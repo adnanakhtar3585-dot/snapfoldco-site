@@ -1,0 +1,1964 @@
+# SnapFoldCo — full guide text for AI tools
+
+SnapFoldCo is a one-time Google Business Profile visibility fix for US dental
+practices (optometrists next), a branch of Xarish Business Solutions
+(https://xarish.com), operating remotely from Pakistan. Price: $49 one-time
+for the first 5 clients, then $79, after a free 1-page audit; 48-hour
+turnaround Monday-Friday; full refund if no fixable work is delivered.
+Contact: contact@xarish.com. No ranking promise, no fake reviews, no clients
+yet; "Riverside Dental" is a fictional sample. Claiming/verification is
+owner-only. Guides hub: https://snapfoldco.com/guides
+
+
+
+---
+
+Source: https://snapfoldco.com/free-google-business-profile-checker
+Free tool · For US dental practices
+
+# Free Google Business Profile Checker
+
+Open your Google listing, tick the 15 things it already has, and get a score out of 100 — plus the exact list of what is missing. Two minutes, no email, nothing to install.
+
+Updated 15 December 2026 · SnapFoldCo
+
+Honest note: this is a self-check you fill in, not a live scan of Google. Your answers stay in your browser.
+
+## Tick what your profile already has
+
+Be strict with yourself. If it is half-done, leave it unticked — that is the point of the score.
+
+Profile is claimed and verified by you
+Business description is filled in
+Primary category is correct (e.g. Dentist)
+Secondary categories are added
+Services are listed, with prices where you can
+Opening hours are set and accurate
+Holiday / special hours are set
+Appointment booking link is added
+Phone number matches your website exactly
+At least 10 photos on the profile
+New photos added in the last 90 days
+Reviews are replied to (good and bad)
+A Google Post in the last 30 days
+Attributes are filled in (accessibility, payments, etc.)
+Website link goes to the right page
+
+See my score →
+
+### Your score
+
+### What is missing, in fix order
+
+Want the full version? The $19 DIY kit is the 57-point audit with review-reply and post templates. Or request the free 1-page audit and we will check your actual listing for you.
+
+Prefer to read it as a list? See the Google Business Profile checklist for dentists. Wondering whether ChatGPT names your practice? Check that here.
+
+Why this matters
+
+## Most dentist profiles are unmanaged.
+
+The items above are not decoration. They are what a patient sees in the ten seconds before they decide who to call.
+
+55.2%
+of dentist profiles are unclaimed — the highest of any local business category studied.
+
+28%
+of US Google Business Profiles are unclaimed — no one is managing them at all.
+
+1 vs 28
+Median review count: 1 review for unclaimed profiles, 28 for claimed ones.
+
+Source: Suff Digital, September 2026 — analysis of 23,164 US Google Business Profiles. Medians from that study, not a promise about your listing.
+
+### Scored under 85?
+
+Two honest options. Fix it yourself with the $19 kit (57-point audit, 10 review-reply templates, 8 post templates, 21-page PDF), or get the free 1-page audit and see exactly what we would fix before you pay anything. Done-for-you is $49 for the first 5 clients, then $79, 48-hour turnaround, no retainer, no ranking promise.
+
+Get my free audit → Get the $19 kit
+
+Questions
+
+## Straight answers, before you ask.
+
+Is this checker scanning my Google profile live?
+No. It is a self-check: you open your own Google Business Profile, tick what is already there, and the tool scores it in your browser. Nothing is sent anywhere and no email is asked for. If you want us to look at the actual listing, the free 1-page audit does that.
+
+What score should a dental practice aim for?
+85 or above means the basics patients and Google look for are in place. Below 65 usually means visible gaps — missing hours, few photos, unanswered reviews — that cost calls. The score is a guide to what to fix first, not a ranking measure.
+
+What is the single most important item on the list?
+Claiming and verifying the profile. In a September 2026 Suff Digital analysis of 23,164 US Google Business Profiles, 55.2% of dentist profiles were unclaimed, and unclaimed profiles had a median of 1 review versus 28 for claimed ones. Until you claim it, you cannot reliably fix the rest.
+
+I scored low. What do I do next?
+Fix the missing items in the order shown, starting with claiming the profile, hours, and categories. If you would rather have the full 57-point version with templates, that is the $19 DIY kit. If you want it done for you, request the free audit first and we will show you exactly what we would change.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Dental practice not showing on Google Maps?
+Scored low, or missing entirely? Work the causes in fix order.
+
+### Unclaimed Google Business Profile? A dentist guide
+55.2% of dentist profiles are unclaimed. Check and claim yours.
+
+### Google Business Profile categories for dentists
+The primary category is a relevance gate — get it right.
+
+### What GBP optimization costs dentists
+Published 2026 prices compared before you pay anyone.
+
+### All guides
+Every guide grouped by the job you are doing.
+
+### GBP statistics for dentists
+The numbers behind the score, with sources.
+
+### How to get more Google reviews
+Fix the weakest part of most scores.
+
+
+---
+
+Source: https://snapfoldco.com/chatgpt-dentist-recommendations
+For US dental practices
+
+# How ChatGPT recommends dentists — and how to check if it names you
+
+Patients have started asking AI tools who to call instead of scrolling Google. This page shows you how to test whether your practice comes up, what those tools look at, and what to fix if competitors are named instead of you.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The shift
+
+## Nearly half of consumers now ask AI for local recommendations.
+
+This is recent, and it is moving fast. A practice that is invisible to AI tools is invisible to a growing share of new patients.
+
+45%
+of US consumers used AI tools for local business recommendations in the past 12 months.
+
+6%
+was the figure a year earlier — this went from fringe to mainstream in one survey cycle.
+
+31%
+used ChatGPT specifically for local recommendations, the most-used tool in the survey.
+
+Source: BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults, surveyed February 2026.
+
+Test it yourself
+
+## 10 prompts to paste into ChatGPT, Gemini, Perplexity or Google AI
+
+Replace the parts in [brackets] with your city, area and insurance. Run each prompt two or three times — answers vary between runs, so one result proves little. Note which practices get named and whether yours is among them.
+
+Who is the best dentist in [city]?
+
+Recommend a dentist in [city] for a nervous patient.
+
+Emergency dentist near [area] — who can see me today?
+
+Which dentists in [city] are open on Saturday?
+
+Best dentist in [city] for dental implants, with prices if you have them.
+
+Dentist in [city] that accepts [insurance name] — who should I call?
+
+Family dentist in [city] that is good with kids?
+
+I need a toothache looked at in [city]. Which practices have good reviews?
+
+Compare the top-rated dental practices in [city].
+
+Dentist near [landmark or neighborhood] with evening appointments?
+
+If the same two or three competitors keep appearing and you never do, that is not bad luck. It usually means the facts about your practice are incomplete or inconsistent in the places these tools read.
+
+What AI tools look at
+
+## They recommend what they can verify.
+
+AI tools do not visit your practice. They assemble an answer from listings, reviews, your website and directories. Consistent, complete facts are what get a practice into that answer.
+
+### Consistent name, address, phone
+The same practice name, address and phone number on Google, your website and every directory. Mismatches make tools unsure you are one real business.
+
+### A claimed, complete Google profile
+Correct categories, services, hours, photos and a booking link. An unclaimed profile is a blank where your practice should be.
+
+### Reviews, and replies to them
+Recent reviews with owner replies signal an active, trusted practice. A wall of unanswered reviews signals the opposite.
+
+### Clear facts on your website
+Hours, services, insurance accepted, location and booking, written plainly on pages a tool can read — not buried in images or PDFs.
+
+### Directory listings that agree
+Healthgrades, Yelp, insurance directories and local listings carrying the same details as your Google profile.
+
+### Structured data (schema)
+Machine-readable facts on your website — opening hours, services, address — so tools do not have to guess.
+
+The fix list
+
+## Seven steps, in order.
+
+Claim and verify your Google Business Profile. Only the owner can do this, and everything else depends on it.
+
+Complete every field. Description, categories, services with prices where you can, hours and holiday hours, appointment link, attributes, 10+ real photos.
+
+Reply to your reviews. All of them, briefly and professionally — and keep replying as new ones arrive.
+
+Make your website facts plain. Hours, services, insurance, address and phone as readable text on the homepage and contact page.
+
+Fix your directory listings. Same name, address and phone everywhere; remove duplicates and old addresses.
+
+Add structured data. LocalBusiness/Dentist schema with hours and services, matching what is visible on the page.
+
+Re-test monthly. Run the 10 prompts above, record who gets named, and watch whether your practice starts appearing.
+
+Not sure where your profile stands? Run the free 15-point checker first — it takes two minutes.
+
+### The honest limit
+
+Nobody can guarantee ChatGPT or any AI tool will recommend your practice. Answers vary between runs, tools and users. What you control is whether the facts about your practice are complete and consistent everywhere these tools look. That is worth doing either way — it is the same work that makes your Google listing convert.
+
+### Want the working version?
+
+The AI Visibility Kit — $29 gives you the full prompt set, a tracker for recording which tools name you, and the step-by-step fixes. Or start free: request the free 1-page audit of your Google profile, or run the free checker yourself.
+
+Get the AI Visibility Kit — $29 → Free audit first
+
+Questions
+
+## Straight answers, before you ask.
+
+Can anyone guarantee ChatGPT will recommend my practice?
+No. AI answers change from run to run and from person to person, and no one controls what ChatGPT, Gemini or Perplexity say. Anyone selling a guarantee is selling something they cannot deliver. What you can control is whether the facts about your practice are complete, consistent and easy for these tools to find.
+
+How do I check whether ChatGPT names my practice?
+Ask it the way a patient would: 'Best dentist in [your city]' or 'Emergency dentist near [your area]'. Run each prompt two or three times, because answers vary, and try the same prompts in Gemini, Perplexity and Google's AI answers. If competitors keep coming up and you never do, that is the gap to work on.
+
+Does my Google Business Profile affect AI recommendations?
+Yes, it is one of the main sources. AI tools pull from business listings, reviews, your website and directories. A claimed, complete profile with accurate hours, services and replied-to reviews gives them consistent facts to work with. An unclaimed or half-empty profile gives them almost nothing.
+
+What does the $29 AI Visibility Kit add to this page?
+This page gives you the prompts and the principles. The kit is the working version: the full prompt set, a tracker for recording which tools name you and how often, and step-by-step fixes for your profile, website facts and directory listings. It does not promise ChatGPT will recommend you — nothing honest can.
+
+Related: Google Business Profile checklist for dentists · $19 DIY kit
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Unclaimed Google Business Profile? A dentist guide
+AI tools repeat stale facts from unclaimed listings. Claim yours.
+
+### Google Business Profile categories for dentists
+Structured facts AI tools lean on start with category and services.
+
+### How to respond to negative Google reviews
+Reviews get summarised by AI too — reply calmly, every time.
+
+### Dental practice not showing on Google Maps?
+Invisible on Maps usually means invisible to AI as well.
+
+### GBP statistics for dentists
+AI recommendation data with sources.
+
+### Services list for dentists
+Clear services are what AI answers quote.
+
+### All guides
+The full visibility library.
+
+
+---
+
+Source: https://snapfoldco.com/google-business-profile-checklist-dentists
+Checklist · For US dental practices
+
+# Google Business Profile Checklist for Dentists
+
+Everything your Google listing needs so patients find you, trust what they see, and call. Work down the list — the highest-impact items are first. Want a score instead? Use the free checker.
+
+Updated 15 December 2026 · SnapFoldCo
+
+Why bother
+
+## Most dentist profiles are unmanaged.
+
+That is the opportunity: a complete, accurate profile already puts you ahead of half the practices in your area.
+
+55.2%
+of dentist profiles are unclaimed — the highest of any local business category studied.
+
+28%
+of US Google Business Profiles are unclaimed — no one is managing them at all.
+
+1 vs 28
+Median review count: 1 review for unclaimed profiles, 28 for claimed ones.
+
+Source: Suff Digital, September 2026 — analysis of 23,164 US Google Business Profiles. Medians from that study, not a promise about your listing.
+
+The checklist
+
+## 30 checks, grouped the way patients look at them.
+
+### Basics
+
+CheckWhat "good" looks like
+
+| Profile claimed and verified | You control it in Google Business Profile Manager; no duplicate listings for the same practice.
+
+| Practice name exact | Your real-world name only — no keywords or city names stuffed into it.
+
+| Address and service area correct | The address patients should drive to; service area only if you genuinely travel to patients.
+
+| Phone number matches your website | Same number on Google, your site and directories, answered during opening hours.
+
+| Website link works | Goes to your homepage or booking page and loads fast on a phone.
+
+| Business description written | 2–3 plain sentences: who you treat, where, services, how to book.
+
+### Categories & services
+
+CheckWhat "good" looks like
+
+| Primary category correct | Usually 'Dentist' — the category patients search for most.
+
+| Secondary categories added | Cosmetic dentist, emergency dental service, dental clinic — only ones that truly apply.
+
+| Every service listed | Cleanings, exams, whitening, implants, Invisalign, emergency care and the rest you offer.
+
+| Service descriptions filled in | One or two plain sentences per service, written for patients.
+
+| Prices where you can show them | At least for common items like exams and cleanings; 'from' prices are fine.
+
+### Hours & booking
+
+CheckWhat "good" looks like
+
+| Regular hours set for all 7 days | Including explicit closed days — 'hours unknown' sends patients elsewhere.
+
+| Holiday and special hours set | Updated ahead of every holiday period.
+
+| Appointment link added | Direct link to online booking, tested end to end.
+
+| Attributes filled in | Accessibility, payment options, parking and anything else that applies.
+
+### Photos
+
+CheckWhat "good" looks like
+
+| 10+ real photos | Exterior (so patients recognise it), reception, treatment rooms, team at work.
+
+| Logo and cover photo set | Clear logo; cover photo is your practice, not a stock smile.
+
+| Fresh photos in the last 90 days | A few new ones each quarter; remove anything outdated.
+
+| No stock-photo padding | Patients can tell. Real photos build the trust that gets the call.
+
+### Reviews
+
+CheckWhat "good" looks like
+
+| Every review replied to | Thank happy patients by name; answer unhappy ones calmly and take it offline.
+
+| Replies within a few days | Recent replies show the practice is active and listening.
+
+| Asking happy patients for reviews | A simple, honest ask after treatment — never incentives, never gating, never fake reviews.
+
+| Review link shared | Short link on your website and in follow-up messages so patients can find it.
+
+### Posts & updates
+
+CheckWhat "good" looks like
+
+| A Google Post in the last 30 days | An offer, a seasonal reminder, a new service, a practice update.
+
+| Offers and events posted with dates | Anything time-limited shows its end date and is removed when it expires.
+
+| Questions answered in description/services | Common patient questions covered in your description, services and website FAQ. Do not seed questions and answers on the profile itself.
+
+### Accuracy checks
+
+CheckWhat "good" looks like
+
+| Name/address/phone identical everywhere | Google, website, Yelp, Healthgrades, insurance directories — one version of the truth.
+
+| No duplicate or old listings | Old addresses and duplicate profiles merged or removed.
+
+| Details re-checked quarterly | Hours, phone, services and photos reviewed every three months, and after any change.
+
+| AI tools can find the same facts | Test what ChatGPT says about dentists in your city — see our ChatGPT dentist guide.
+
+Common mistakes
+
+## The five we see most.
+
+### 1. Never claiming the profile
+More than half of dentist profiles are unclaimed. Until you claim yours, hours, photos and services are whatever Google guessed — and you cannot fix them reliably.
+
+### 2. Keywords stuffed into the practice name
+'Best Dentist Implants [City] Dental' risks suspension and looks desperate to patients. Use your real name; put services in the services list.
+
+### 3. Hours that are wrong or missing
+'Hours unknown' or a patient arriving at a locked door on a holiday. Set regular and special hours, and re-check them quarterly.
+
+### 4. Stock photos, or none
+Patients choose the practice they can picture themselves in. Ten real photos beat fifty stock smiles.
+
+### 5. Ignoring reviews
+Unanswered negative reviews sit at the top of your listing doing damage. A calm, brief reply to every review is free and it works.
+
+### Bonus: details that disagree
+A different phone number on Yelp, an old address on an insurance directory. Mismatches confuse Google, AI tools and patients alike.
+
+### Want the full 57-point version, with the words?
+
+The $19 DIY kit expands this checklist into a 57-point audit and adds 10 review-reply templates and 8 Google Post templates (21-page PDF, instant delivery, 7-day refund). Rather have it done for you? Start with the free 1-page audit — the fix is $49 for the first 5 clients, then $79, in 48 hours, no retainer and no ranking promise. Or score yourself first with the free checker.
+
+Get the $19 kit → Free audit
+
+Questions
+
+## Straight answers, before you ask.
+
+How long does this checklist take to work through?
+Most practices get through the basics — claim, categories, hours, description, photos — in one sitting of an hour or two. Reviews and posts are ongoing: reply as reviews arrive and post about once a month. The checklist is written so the highest-impact items come first.
+
+My profile is unclaimed. Can I still use this checklist?
+Yes, but claiming comes first. Google requires the business owner to claim and verify the profile; nobody can do that for you. In a September 2026 Suff Digital analysis of 23,164 US profiles, 55.2% of dentist profiles were unclaimed. Once yours is claimed, work down the list.
+
+Will completing this checklist make me rank first on Google Maps?
+No checklist can promise that, and this one does not. Ranking depends on competition, distance, reviews and time. What completing it does is remove the avoidable reasons patients pass you by: wrong hours, no photos, unanswered reviews, missing services.
+
+What is the difference between this page and the $19 kit?
+This page is the checklist in summary form. The kit is the full 57-point audit with what to check and what 'good' looks like at each point, plus 10 review-reply templates and 8 Google Post templates in a 21-page PDF. If you want the words as well as the list, that is the kit.
+
+Related: How ChatGPT recommends dentists · Free profile checker
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Unclaimed Google Business Profile? A dentist guide
+Checklist item one is claiming — here is how, step by step.
+
+### Google Business Profile categories for dentists
+Primary category by practice type, secondaries done honestly.
+
+### How to respond to negative Google reviews
+HIPAA-safe example replies for the reviews on your checklist.
+
+### What GBP optimization costs dentists
+DIY, one-time fix or retainer — published prices compared.
+
+### Description examples
+Four counted 750-character examples.
+
+### Services list for dentists
+Every treatment, plainly worded.
+
+### Google Posts examples
+Ten posts to adapt.
+
+
+---
+
+Source: https://snapfoldco.com/google-business-profile-optimization-cost-dentists
+Pricing guide · For US dental practices
+
+# How Much Does Google Business Profile Optimization Cost for Dentists?
+
+Published 2026 prices, attributed and checked — one-time setups, agency retainers, DIY, and where a flat $49/$79 fix fits. No ranking promises at any price.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: a one-time Google Business Profile setup from a freelancer or local SEO specialist commonly costs a few hundred dollars, while dental marketing agencies usually sell profile work inside a monthly retainer starting around $800 a month. You can also do it yourself for free, buy a guided kit, or pay a flat one-time fix. Which one is right depends less on your budget than on what is actually wrong with your listing — and whether you need ongoing marketing at all.
+
+This page puts real, published prices side by side so you can judge quotes calmly. Every market figure below was checked on 15 December 2026 and is attributed to the business that published it. Prices change, and a quote for your practice may differ — treat these as the going range, not a promise from anyone.
+
+The market, with receipts
+
+## What dentists are actually quoted in 2026.
+
+Published price (checked 15 December 2026)Who publishes itWhat it is
+
+| $350–$650 one-time | Hasnain Local SEO (Columbus) | One-time Google Business Profile setup
+
+| $400 setup + $200/month | Zio Advertising | Profile setup, then monthly management
+
+| From $800/month | Frisler Digital | Dental local SEO including Google Business Profile work
+
+| Median entry $799/month; range $349–$1,100/month | ClinicOps tally, 29 November 2026 (5 agencies) | Dental SEO-only plans at entry level
+
+| $300–$2,500/month | OfficeConsumer | Google Business Profile optimization for small businesses generally
+
+| Free audit, then $49 (first 5 clients) / $79 one-time | SnapFoldCo — our pricing page | One-time profile fix, 48 hours, no retainer
+
+Notice the pattern: the profile itself is a one-time job, but most agencies sell it inside a monthly bundle with website SEO, content, ads or review software. That bundle may be worth it if you want ongoing patient acquisition. It is overkill if your only problem is wrong hours, a missing category, no photos and unanswered reviews.
+
+Four ways to pay for it
+
+## DIY, one-time fix, freelancer, or agency retainer.
+
+OptionTypical costWhat you getWhat you do not getWho it suits
+
+| Do it yourself | $0, or $19 for our DIY kit | Full control; you learn your own listing | Your time — usually 2–4 hours done properly | Owners who like doing it and have a quiet afternoon
+
+| One-time fix | $49 first 5 / $79 at SnapFoldCo; $350–$650 setup elsewhere | Categories, services, hours, description, photos organised, review replies, before/after report | Ongoing posts, review monitoring, website SEO | Practices whose listing is neglected but whose marketing is otherwise fine
+
+| Freelancer | Varies widely; often the $350–$650 setup band | A named person, flexible scope | Consistency and accountability vary; check what is included in writing | Practices that want a local person and can vet them
+
+| Agency retainer | From about $800/month for dental local SEO | Profile plus website SEO, content, reporting, sometimes ads | A quick exit — contracts and minimum terms are common | Practices actively buying growth, not just fixing a listing
+
+### What a fair one-time price includes
+Claimed-status check, correct primary and secondary categories, every real service listed with a plain-English description, regular and holiday hours, appointment link, attributes, a written business description, photos organised and captioned, replies to existing reviews, and a report showing before and after. If a quote does not name these items, ask what exactly the money buys.
+
+### What no price can buy
+Nobody — at $79 or $2,500 a month — can guarantee you rank first on Google Maps, and anyone who promises that is selling you a story. Ranking depends on distance, competition, reviews and time. Claiming and verifying the profile is also owner-only: Google requires the business owner to do it, so a provider who says they will claim it for you is cutting a corner that can cost you control of your own listing.
+
+Before you spend anything
+
+## Find out what is actually broken first.
+
+Start free. Run your listing through our free Google Business Profile checker — 15 checks, a score out of 100, and the list of what is missing. Then work through the GBP checklist for dentists to see what “good” looks like field by field. If the gaps are small, fix them yourself in an afternoon and spend nothing.
+
+If the list is long and your time is worth more than the fix, that is when paying makes sense. Our route is deliberately small: a free 1-page audit first, naming every gap on your live listing. You only pay — $49 for the first five clients, then $79, one time — if the audit shows fixable work, and you get a full refund if no fixable work is delivered. Prefer to do it with guidance? The $19 DIY kit is the 57-point audit plus review-reply and post templates. See pricing and the FAQ for payment and refund details, stated plainly.
+
+One more honest limit: a fixed profile helps patients who already see you choose you, and it helps Google and AI tools describe you accurately — see how ChatGPT recommends dentists. It does not manufacture demand in a town where nobody is searching. If your profile is already complete and calls are still slow, your problem is probably reviews, distance or competition, not optimization — and no retainer should be sold to you until someone says which.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day. No card, no obligation — use it as your own checklist, or order the $49/$79 fix from it.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+How much should a dentist pay for Google Business Profile optimization?
+For a one-time setup or fix, published prices checked on 15 December 2026 run from $350–$650 (Hasnain Local SEO) to $400 plus $200 a month for management (Zio Advertising). Dental agencies usually bundle profile work into local SEO retainers from about $800 a month. SnapFoldCo charges $49 for the first five clients, then $79 one-time, after a free audit — deliberately below market because the scope is the profile only, with no retainer.
+
+Is a monthly retainer worth it just for my Google profile?
+Usually not for the profile alone. A profile needs a thorough one-time fix, then light upkeep: reply to reviews as they arrive, post about monthly, update holiday hours. A retainer makes sense when it also buys website SEO, content or ads you actually want. If a quote is monthly, ask what happens each month, in writing.
+
+Can anyone guarantee I will rank first on Google Maps if I pay more?
+No. Ranking depends on relevance, distance and prominence, and Google does not sell the top Maps position as part of optimization. Paying more can buy more work, but a ranking guarantee at any price is a red flag. The honest promise is a complete, accurate, trustworthy listing — not a position.
+
+Why is claiming and verifying my profile not included in the price?
+Because Google requires the business owner to claim and verify the profile. No provider can legitimately do that step for you. What a good provider does is fix everything else and hand you exact steps for the owner-only part, which is how our fix and handover checklist work.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Dental practice not showing on Google Maps?
+Diagnose why patients cannot find you before paying anyone to fix it.
+
+### Unclaimed Google Business Profile? A dentist guide
+55.2% of dentist profiles are unclaimed. Check yours and claim it safely.
+
+### Google Business Profile categories for dentists
+The primary category is a relevance gate — pick the right one for your practice type.
+
+### How to respond to negative Google reviews
+HIPAA-safe example replies you can copy and adapt today.
+
+### GBP statistics for dentists
+Cost data alongside review and ranking stats.
+
+### About SnapFoldCo
+Why our price is one flat fee.
+
+### All guides
+Free help before you pay anyone.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/dental-practice-not-showing-on-google-maps
+Diagnostic guide · For US dental practices
+
+# Dental Practice Not Showing on Google Maps? Work the Causes in Order
+
+Search-by-name versus “dentist near me” tells you which problem you have. Here is the fix order — including the one cause nobody can fix for you.
+
+Updated 15 December 2026 · SnapFoldCo
+
+First, work out which problem you have. Search for your practice by its exact name. If your listing appears, your profile exists and is indexed — your problem is ranking for searches like “dentist near me”, which is a relevance, distance and prominence contest. If your practice does not appear even by name, something more basic is wrong: the profile may be unclaimed, unverified, suspended, duplicated, or attached to the wrong address. Those two problems have different fixes, and confusing them wastes money.
+
+Do the test properly: use a phone or a browser window where you are not signed in as the practice, and search from outside your building if you can. Checking from inside your own practice distorts results, because Google personalises local results around the searcher’s location — you will look artificially close, or oddly absent, in ways patients across town never experience.
+
+How Google decides
+
+## Relevance, distance, prominence — in plain English.
+
+### Relevance
+Does your profile match what was searched? Your primary category, services and description tell Google what you are. A general practice categorised as something else is invisible for “dentist” searches no matter how good it is.
+
+### Distance
+How far is the searcher from your door? This is the one factor you cannot optimize. A practice across town will rarely outrank nearer, equally good practices for “near me” searches — and nobody honest will promise otherwise.
+
+### Prominence
+How well-known and trusted does Google think you are? Reviews and their recency, a complete profile, consistent details across the web, and a real website all feed this. It is the factor you can most improve over time.
+
+Causes, in fix order
+
+## Work down this list — cheapest and most damaging first.
+
+Unclaimed or unverified profile. More than half of dentist profiles are unclaimed (Suff Digital, September 2026). An unclaimed listing can still show, but you cannot correct it, reply to reviews, or add services — and Google may show stale details it gathered elsewhere. Claiming and verifying is owner-only; see our unclaimed profile guide for the steps.
+
+Suspended profile. If a previously visible listing vanishes entirely, suspension is a likely cause — often triggered by a keyword-stuffed name, a virtual address, or edits that look like a different business. Fix the underlying issue first, then request reinstatement through Google. Do not create a replacement listing; that usually makes it worse.
+
+Wrong primary category. The primary category is the strongest relevance signal you control. “Dentist” for a general practice, “Orthodontist” for an ortho practice, and so on. Our categories guide maps practice type to category.
+
+Keyword-stuffed business name. “Best Dentist Implants [City]” may look clever and risks suspension and patient distrust. Your profile name should be your real-world practice name, exactly as patients see it on your sign.
+
+Duplicate listings. An old address, a former partner’s listing, or a second profile for the same practice splits reviews and confuses Google about which one to show. Duplicates need merging or removal, not more content.
+
+Wrong pin or address. If the map pin sits on the wrong street or the address is a suite number Google cannot parse, distance calculations and directions go wrong. Check the pin from a patient’s phone, not just your dashboard.
+
+Incomplete profile. Missing hours, no services, no photos, no description. Google has little to match against searches, and patients have little reason to choose you over a complete listing. The checklist for dentists covers all 30 checks.
+
+Too few or too old reviews. A practice with 4 reviews from 2023 competes badly against neighbours with 200 recent ones. You cannot buy reviews — that violates Google policy and FTC rules — but you can ask every happy patient, honestly, and reply to every review you get.
+
+Distance. Sometimes the honest answer is that you are simply farther from most searchers than your competitors. Then the goal shifts: be the obvious choice in your immediate area, and be findable for specific services — implants, aligners, emergency care — where patients travel further.
+
+Self-check
+
+## A 15-minute diagnostic you can run today.
+
+Search your exact practice name, signed out. Note whether the listing appears, whether it says you can claim it, and whether the address, phone and hours are right. Then search “dentist near me” and “dentist [your town]” from a spot a mile or two away and note where you appear — or whether you appear at all. Screenshot both; they are your before picture.
+
+Next, score the profile itself with our free checker: 15 points covering claim status, categories, services, hours, photos and reviews, with a score out of 100 and the missing items listed. If the checker flags basics, fix basics before buying anything. If the profile is complete but you still do not show, look at reviews, duplicates and category — in that order.
+
+Also test the newer front door: ask ChatGPT for a dentist in your town and see who gets named. Our ChatGPT dentist guide has 10 prompts to try and explains what feeds those answers. The same accurate, complete profile helps in both places; there is no separate trick, and nobody can guarantee a recommendation.
+
+If you would rather have the diagnosis done for you, the free 1-page audit names every gap on your live listing, field by field. From there you can fix it yourself, use the $19 DIY kit, or order the one-time fix — $49 for the first five clients, then $79, in 48 hours. Pricing and the FAQ state the limits plainly, including the one thing we will never promise: a ranking position. For what other providers charge, see what GBP optimization costs dentists.
+
+### Not sure which cause is yours?
+
+Send your practice name and Google Maps link for the free audit. We will tell you what is actually wrong — including if the answer is distance, which no one can fix for you.
+
+Get the free audit → Run the free checker
+
+Questions
+
+## Straight answers, before you ask.
+
+Why does my dental practice show up by name but not for “dentist near me”?
+Because those are different tests. A name search just finds your listing; a “dentist near me” search ranks you against every nearby practice on relevance, distance and prominence. Showing by name but not in the local results usually means your category, services, reviews or distance are losing that contest — start with category and completeness, then reviews.
+
+How long after fixing my profile will I start showing on Google Maps?
+Edits such as hours, categories and services typically appear within days once Google accepts them, though some changes are reviewed. Ranking improvement, if it comes, is slower — weeks to months — because it also depends on reviews accumulating and competitors standing still. Anyone promising a position by a date is guessing.
+
+My listing disappeared completely. What should I do first?
+Check whether it is suspended before creating anything new. Sign in to Google Business Profile Manager and look for a suspension notice. Common triggers are keyword-stuffed names, ineligible addresses and duplicate listings. Fix the cause, then request reinstatement. A replacement listing usually deepens the problem.
+
+Can I pay someone to make my practice show up first?
+You can pay for the work — categories, services, photos, review replies — and published one-time prices run into the hundreds of dollars, with agency retainers from about $800 a month. You cannot pay for a guaranteed position, and distance cannot be bought. Our free audit tells you which of your problems money can actually solve.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Unclaimed Google Business Profile? A dentist guide
+The most common root cause — check, claim and secure your listing.
+
+### Google Business Profile categories for dentists
+Wrong primary category is a silent visibility killer. Fix it in minutes.
+
+### What GBP optimization costs dentists
+Published 2026 prices compared, so you can judge any quote calmly.
+
+### How to respond to negative Google reviews
+Reviews feed prominence — reply to every one, safely and well.
+
+### Profile suspended?
+Fix first, then appeal with evidence.
+
+### GBP statistics for dentists
+Ranking-factor weights, sourced.
+
+### All guides
+Every diagnostic in one place.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/google-business-profile-categories-for-dentists
+Categories guide · For US dental practices
+
+# Google Business Profile Categories for Dentists: Get the Gate Right
+
+Primary category by practice type, secondary categories only for real services, and the services list patients actually read. Updated with honest limits.
+
+Updated 15 December 2026 · SnapFoldCo
+
+Your primary category is a relevance gate. Before Google weighs your reviews or your distance, it decides whether your practice is even the kind of business the patient searched for — and the primary category is the clearest signal you give it. A general practice listed primarily as a “Dental clinic” or, worse, something inherited from a previous tenant, can be invisible for “dentist near me” while doing everything else right.
+
+The rule is simple: your primary category should name what your practice mainly is, in the words patients search with. Secondary categories then cover the other real services you offer. Categories are not a place to stuff every treatment you have ever done, and adding categories for services you do not provide misleads patients and risks edits, complaints and suspension.
+
+Primary category by practice type
+
+## Pick the one that matches your front door.
+
+Practice typePrimary categoryNotes
+
+| General / family practice | Dentist | The category patients search most. Default choice unless a specialty defines you.
+
+| Orthodontics | Orthodontist | Use it if braces and aligners are the practice, not a side service.
+
+| Root canal specialty | Endodontist | Referral-driven; accuracy matters more than volume.
+
+| Gum specialty | Periodontist | Pair with implant-related services if you place implants.
+
+| Oral surgery | Oral surgeon | Extractions, implants, jaw surgery — name the specialty.
+
+| Children’s dentistry | Pediatric dentist | Parents search this exact term; do not hide under “Dentist”.
+
+| Restorative specialty | Prosthodontist | Crowns, bridges, dentures, full-mouth work.
+
+| Cosmetic-led practice | Cosmetic dentist | Only if cosmetic work genuinely leads; otherwise keep “Dentist” primary and add this secondarily.
+
+A multi-specialty group practice should choose the category patients most often search for that location, then use secondary categories and the services list for the rest. If two locations genuinely differ — one general, one orthodontic — each location’s profile should say so.
+
+Secondary categories & services
+
+## Secondaries for real services. Services for everything else.
+
+Add a secondary category only when a patient could book that service with you this week. For a typical general practice that might include Cosmetic dentist, Emergency dental service (only if you genuinely take emergencies), and Dental clinic where it adds clarity. Three to five honest secondaries beat nine aspirational ones.
+
+Everything more specific belongs in the services list, where patients actually read it: cleanings and exams, fillings, crowns, root canals, extractions, dental implants, clear aligners, teeth whitening, veneers, dentures, pediatric checkups, emergency toothache appointments. Write one or two plain sentences per service — who it is for, what happens, how to book — and add “from” prices for common items where you can. Services with descriptions help Google match specific searches like “implant dentist” or “emergency dentist open Saturday”, and they help patients self-select before they call.
+
+Keep the three layers consistent: category says what you are, services say what you do, and your description says who you treat and where. When those three disagree — category says orthodontist, services list cleanings, description talks about implants — Google and patients both get confused, and confused listings get passed over. The GBP checklist for dentists shows how categories sit alongside hours, photos and reviews.
+
+### Mistake: copying a competitor
+Your neighbour’s categories describe their practice, not yours. Copying them imports their mistakes and advertises services you may not offer. Audit your own front door instead.
+
+### Mistake: categories as keywords
+Adding every dental-adjacent category to “cover searches” dilutes relevance and can trigger Google edits or suspension. Relevance is a gate, not a net.
+
+### Mistake: emergency category, no emergencies
+If nobody answers on Saturday, do not claim emergency dental service. A patient in pain who reaches a voicemail leaves the review you deserve.
+
+### Mistake: never re-checking
+Categories get suggested and edited by the public on unclaimed listings. Claim your profile, then re-check categories quarterly — see the unclaimed profile guide.
+
+Check yours in two minutes
+
+## Then decide if it needs more than categories.
+
+Search your practice name, signed out, and read the category shown under your name. Then search the service you most want — “implant dentist [town]”, “orthodontist near me” — and see who appears. If you are absent, category and services are the first suspects; our not-showing diagnostic works the full cause list in order.
+
+Run the free checker for a scored view of the whole profile, not just categories. Categories also feed AI answers: tools like ChatGPT lean on the same structured facts, which is why the ChatGPT dentist guide starts with profile accuracy. No category choice guarantees a ranking or a recommendation — it removes an avoidable reason to be filtered out.
+
+Want it done for you? The free 1-page audit checks categories and services against what you actually offer. The fix is $49 for the first five clients, then $79 one-time; the $19 DIY kit walks you through it yourself. See pricing, the FAQ, and what optimization costs across the market before deciding.
+
+### Wrong category, invisible practice.
+
+Get the free audit and we will check your primary category, secondaries and services against your real practice — field by field, in writing.
+
+Get the free audit → Run the free checker
+
+Questions
+
+## Straight answers, before you ask.
+
+What primary category should a general dental practice use?
+“Dentist”. It is the term patients search most, and it describes what a general or family practice mainly is. Use a specialty category — Orthodontist, Endodontist, Pediatric dentist and so on — as primary only when that specialty genuinely defines the practice.
+
+How many secondary categories should I add?
+Only ones for services a patient could book with you this week — for many general practices that is three to five, such as Cosmetic dentist or Emergency dental service if you truly take emergencies. More is not better; irrelevant categories dilute relevance and mislead patients.
+
+Do categories affect whether ChatGPT recommends my practice?
+Indirectly, yes. AI tools lean on structured, consistent facts about your practice, and your Google profile is a major source. An accurate primary category and services list help any system describe you correctly — but nobody can guarantee a recommendation, and you should distrust anyone who does.
+
+Can I change my primary category without hurting my listing?
+Yes — correcting a wrong category is one of the highest-value edits you can make, and Google usually accepts it within days. Expect a short review period for some changes. What hurts listings is frequent flipping or adding categories for services you do not offer.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Dental practice not showing on Google Maps?
+Category is cause number three — here is the full diagnostic in fix order.
+
+### Unclaimed Google Business Profile? A dentist guide
+Unclaimed listings get edited by strangers, categories included. Claim yours.
+
+### How to respond to negative Google reviews
+Categories get you considered; review replies help you get chosen.
+
+### What GBP optimization costs dentists
+Published prices for fixing categories, services and the rest of the profile.
+
+### Services list for dentists
+Treatments under each category.
+
+### Description examples
+Say it in 750 characters.
+
+### Profile suspended?
+A misleading category is a common trigger.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/how-to-respond-to-negative-google-reviews-dentist
+Reviews guide · For US dental practices
+
+# How to Respond to Negative Google Reviews as a Dentist
+
+Reply to every one, never confirm a patient, take it offline. Six copy-ready examples — long wait, billing, pain, one-star, and fake reviews.
+
+Updated 15 December 2026 · SnapFoldCo
+
+Reply to every negative review, briefly and calmly — and never confirm the reviewer is your patient. That second rule is the one dental practices break most often. Under HIPAA, confirming that someone received treatment, or mentioning what treatment they had, can disclose protected health information in public. A reply that says “we are sorry your crown still hurts” has already said too much, however kind it sounds.
+
+The safe pattern is: thank them for the feedback, express regret that their experience fell short, state your standard in general terms, and invite them to contact the practice directly so it can be looked into. You are writing for the next hundred patients reading the exchange, not arguing with this one. Two to four sentences is enough; long defensive replies read as guilt.
+
+Two hard rules sit behind all of this. Never buy, write or incentivise reviews, and never gate them by steering only happy patients to Google — the FTC’s rule on fake and misleading reviews bans incentivised and insider reviews, and Google’s policy bans gating. And never offer anything of value in exchange for changing or removing a review.
+
+The structure
+
+## Four moves, in order, every time.
+
+### 1. Thank and acknowledge
+“Thank you for taking the time to share this.” No sarcasm, no “as we explained at the time”.
+
+### 2. Regret, without confirming
+“We are sorry to hear the experience did not meet expectations.” Regret about the experience — not admission about treatment.
+
+### 3. State your standard
+“We aim to keep appointments on time and explain costs before treatment.” General, true, and reassuring to readers.
+
+### 4. Take it offline
+“Please contact our office directly so we can look into this.” Give the phone number patients already see on the listing.
+
+Copy-ready examples
+
+## Six replies you can adapt today.
+
+Replace the bracketed parts, keep the structure, and check every reply once for anything that confirms patient status or treatment details.
+
+### Long wait
+
+Thank you for sharing this, and we are sorry for the long wait you described. We work hard to run on time, and clearly we fell short of that standard. If you would like to discuss your visit, please contact our office directly and ask for [name].
+
+### Billing surprise
+
+Thank you for raising this. We understand how frustrating an unexpected bill can be, and we aim to explain costs and insurance estimates before treatment begins. Please contact our office so we can review the details with you privately.
+
+### “Rude staff” claim
+
+We are sorry to hear you felt treated rudely — that is never the experience we want anyone to have. We take feedback about our team seriously and would welcome the chance to hear more. Please reach out to our office directly.
+
+### Pain after treatment
+
+Thank you for letting us know, and we are sorry to hear you are uncomfortable. We cannot discuss individual care in a public reply, but we do want to help. Please contact our office as soon as possible so the clinical team can advise you directly.
+
+### One star, no text
+
+Thank you for the rating. We are sorry we did not earn a better one, and we would value knowing what we could have done differently. If you are willing, please contact our office and tell us — we read every message.
+
+### Fake or wrong-business review
+
+Thank you for the review. We have no record that matches this description, and it may relate to a different practice. If we have that wrong, please contact our office so we can look into it right away.
+For that last case, also flag the review to Google from your profile dashboard, choosing the reason that fits — spam, conflict of interest, or not relevant to this business. Flagging is a request, not a deletion button: Google decides, and a review that merely stings is not a policy violation. Reply calmly in the meantime; readers judge your response more than the accusation.
+
+Make it a habit, not a crisis
+
+## Replies are prominence you control.
+
+Reply within a few days, every time, including the five-star reviews — a named thank-you to happy patients shows the practice is alive and listening. Assign one person to own replies, with the dentist approving anything clinical-adjacent. The GBP checklist for dentists puts reviews alongside hours, photos and categories, and the free checker scores whether you are replying at all.
+
+If you want more words ready to go, the $19 DIY kit includes 10 review-reply templates covering the situations above and more, alongside the 57-point profile audit. Or have existing reviews replied to as part of the one-time fix — $49 for the first five clients, then $79 — starting with the free audit. Details on pricing and in the FAQ.
+
+Finally, reviews now travel further than Google. AI tools summarise them when patients ask for a dentist, as our ChatGPT dentist guide shows. A pattern of calm, professional replies is part of how your practice reads everywhere — and a pattern of silence or defensiveness reads just as clearly. If low review volume is the deeper problem, see why practices do not show on Google Maps and how to claim an unclaimed profile so you can reply at all.
+
+### Unanswered reviews on your listing right now?
+
+The free audit lists them, and the fix includes replies to existing reviews — HIPAA-safe, in your voice, approved by you.
+
+Get the free audit → See the $19 kit templates
+
+Questions
+
+## Straight answers, before you ask.
+
+Can I mention the treatment a reviewer had in my reply?
+No. Confirming someone is a patient, or describing their treatment, can disclose protected health information under HIPAA. Keep replies general: regret the experience, state your standard, and invite direct contact. Discuss specifics only privately, through the practice.
+
+Should I reply to a one-star review with no text?
+Yes, briefly. Thank them, say you are sorry you did not earn a better rating, and invite them to contact the office with details. Silence reads as indifference to every future patient who sees it; a short courteous reply costs a minute.
+
+Can I ask a patient to change or remove a negative review?
+You may resolve their concern and let them decide, but never offer anything of value in exchange for changing or removing a review, and never pressure them. Incentivised reviews violate the FTC rule on fake and misleading reviews and Google policy.
+
+How do I get a fake review removed from my Google profile?
+Flag it from your Google Business Profile dashboard with the policy reason that fits, and reply calmly in public meanwhile. Google reviews the flag and decides; removal is never guaranteed, and a genuine negative review is not removable just because it is unfair.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Unclaimed Google Business Profile? A dentist guide
+You cannot reply to reviews until the profile is claimed. Start here.
+
+### Dental practice not showing on Google Maps?
+Too few or too old reviews is one of nine causes, in fix order.
+
+### Google Business Profile categories for dentists
+Get considered first, then let your replies help you get chosen.
+
+### What GBP optimization costs dentists
+What review management inside retainers and one-time fixes really costs.
+
+### How to get more Google reviews
+Earn the next twenty, ethically.
+
+### GBP statistics for dentists
+Why 20 reviews is the bar.
+
+### All guides
+The full review library.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/unclaimed-google-business-profile-dentist
+Unclaimed profiles · For US dental practices
+
+# Unclaimed Google Business Profile? A Dentist’s Guide to Claiming It
+
+55.2% of dentist profiles are unclaimed, with a median of 1 review versus 28 for claimed ones. Check yours, claim it, and fix the first hour properly.
+
+Updated 15 December 2026 · SnapFoldCo
+
+More than half of US dentist profiles on Google are unclaimed. In a September 2026 Suff Digital analysis of 23,164 US Google Business Profiles, 55.2% of dentist profiles were unclaimed, compared with 28% of US profiles overall. The same study found a median of 1 review for unclaimed profiles versus 28 for claimed ones. Dentists were the most unclaimed category studied — which means that simply claiming and completing your profile puts you ahead of half your local competition before you spend anything.
+
+An unclaimed profile is one Google created from public data — directories, maps data, user suggestions — that no owner has verified and taken control of. It can still appear in search and Maps, with hours, photos and a phone number you never approved. Patients see it, judge it, and call the practice next to it whose listing looks alive.
+
+Why it matters
+
+## What an unclaimed profile costs you.
+
+### Anyone can suggest edits
+On an unclaimed listing, the public can suggest changes to your hours, phone number, category and even name — and Google may accept them. A competitor, a prankster or a well-meaning patient with old information can quietly rewrite your front door.
+
+### Wrong hours, lost patients
+Holiday hours nobody set, a Saturday you actually open shown as closed, an old phone number still ringing nowhere. Each mismatch sends a ready-to-book patient to the next listing.
+
+### No replies, no services, no photos
+You cannot reply to reviews, list implants or aligners, add an appointment link, or post updates. The median unclaimed profile has 1 review; claimed profiles have 28 — partly because claimed owners can ask, reply and engage.
+
+### AI tools repeat the stale version
+ChatGPT and similar tools lean on the same public facts. If Google’s version of you is wrong or thin, AI answers about dentists in your town will skip or misdescribe you — see our ChatGPT dentist guide.
+
+Check, then claim
+
+## Is yours claimed? Two minutes to find out.
+
+Search your practice name on Google, signed out or on a phone that is not logged in as the practice. If the listing offers an “Own this business?” or “Claim this business” prompt, it is unclaimed. You can also search your practice name and town in Google Business Profile Manager: if the profile is not in an account you control, treat it as unclaimed until proven otherwise — sometimes a former employee or agency claimed it years ago, which is its own problem to unwind through Google’s ownership request process.
+
+Claiming itself is owner-only, and that is a protection, not a nuisance: Google requires the business owner to claim and verify the profile, so nobody legitimate can do this step for you. The usual route is to start the claim from the listing or Profile Manager, confirm the practice details exactly as they appear in the real world, and complete whichever verification Google offers — commonly a postcard with a code to your practice address, sometimes phone, email or video verification. Use an email address the practice controls long-term, not a staff member’s personal account, and keep the login details with your other practice credentials.
+
+Two cautions. Do not create a second, duplicate listing because claiming looks slow — duplicates split reviews and can trigger suspension; claim the existing profile instead. And do not stuff keywords into the practice name while you are in there. Your real name, exactly as on your sign, is what patients trust and what Google’s guidelines require. If your listing is missing entirely rather than unclaimed, work through the not-showing diagnostic first.
+
+First hour after claiming
+
+## Fix these, in this order.
+
+Primary category. “Dentist” for a general practice, your specialty if that defines you — the categories guide maps it by practice type.
+
+Hours, including holidays. All seven days, explicit closed days, special hours for the next holiday period.
+
+Phone, website and appointment link. Tested from a phone, exactly as a patient would tap them.
+
+Services with descriptions. Every real service, one or two plain sentences each.
+
+Description. Who you treat, where, what you offer, how to book — two or three honest sentences.
+
+Photos. Exterior, reception, treatment rooms, team. Ten real photos beat stock smiles.
+
+Reply to every existing review. Calmly and without confirming anyone is a patient — examples in how to respond to negative reviews.
+
+That hour covers the highest-impact items on the 30-point checklist for dentists. Score the result with the free checker to see what is left. And be honest with yourself about the limit: claiming and completing the profile removes avoidable reasons patients pass you by. It does not guarantee a Maps position — distance, competition and reviews still count, and nobody can sell you past that.
+
+If you would rather hand the post-claim work over, that is exactly the SnapFoldCo fix: start with the free 1-page audit, then $49 for the first five clients or $79 one-time, done in 48 hours with a handover checklist for owner-only steps. The $19 DIY kit is the guided do-it-yourself version. See pricing, the FAQ, and what optimization costs elsewhere before deciding.
+
+### Claimed it? Now make it worth finding.
+
+Send your practice name and Maps link for the free audit — we will list every gap left on your newly claimed profile, field by field.
+
+Get the free audit → Run the free checker
+
+Questions
+
+## Straight answers, before you ask.
+
+How do I know if my dental practice’s Google profile is unclaimed?
+Search your practice name signed out. If Google shows an “Own this business?” or claim prompt, the profile is unclaimed. Also check Google Business Profile Manager: if the profile is not in an account your practice controls, treat it as unclaimed — a former employee or agency may hold it.
+
+Can someone claim my Google Business Profile for me?
+No — Google requires the business owner to claim and verify the profile, and that protects you from losing control of your own listing. A provider can fix everything after claiming and give you exact steps for the owner-only part, which is how our handover checklist works.
+
+What happens if I create a new listing instead of claiming the existing one?
+You usually create a duplicate. Duplicates split your reviews, confuse Google about which listing to show, and can trigger suspension. Claim the existing profile, even if verification takes a few days, and merge or remove any duplicates you find.
+
+How long does claiming and verifying take?
+Starting the claim takes minutes. Verification depends on the method Google offers: phone, email or video can be quick, while a mailed postcard code commonly takes several business days. Once verified, the first-hour fixes — category, hours, services, photos, review replies — can be done the same day.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Dental practice not showing on Google Maps?
+Unclaimed is cause number one — here is the full diagnostic in fix order.
+
+### Google Business Profile categories for dentists
+The first fix after claiming: the right primary category for your practice.
+
+### How to respond to negative Google reviews
+Once claimed, reply to every review — HIPAA-safe examples included.
+
+### What GBP optimization costs dentists
+After claiming, what fixing the profile should cost — published prices.
+
+### Profile suspended?
+Ownership control prevents half of it.
+
+### How to get more Google reviews
+From 1 review toward 28.
+
+### GBP statistics for dentists
+The unclaimed data, sourced.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/guides
+Guides hub · For US dental practices
+
+# Google Business Profile Guides for Dentists
+
+Every guide we publish, grouped by the job you are trying to do: check the listing, fix the basics, earn reviews, and stay visible in Google and AI answers.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: start with the free checker if you do not know what is wrong, the checklist if you want the full field-by-field list, and the cost guide before you pay anyone — including us. Every guide is free, states its sources, and promises no ranking outcome.
+
+Check your listing first
+
+## Check your listing first.
+
+### Free Google Business Profile checker
+Is my listing complete? Tick 15 things and get a score out of 100, plus what to fix first.
+
+### GBP checklist for dentists
+What does 'good' look like, field by field? 30 checks grouped the way patients look at them.
+
+### Not showing on Google Maps?
+Why can't patients find us? The name-vs-'near me' test and causes in fix order.
+
+### Unclaimed Google profile?
+Is our profile even claimed? 55.2% of dentist profiles are not — check and claim safely.
+
+### Profile suspended?
+Google suspended our listing — what now? Fix first, then appeal with evidence.
+
+Fix the basics
+
+## Fix the basics.
+
+### Categories for dentists
+Which primary category should we pick? By practice type, with honest secondary categories.
+
+### Description examples
+What should our 750-character description say? Four copy-ready examples, counted.
+
+### Services list for dentists
+Which services should we list, and how? A table with plain-English wording.
+
+### Google Posts examples
+What should we post, and how often? Ten copy-ready posts for dental practices.
+
+Reviews
+
+## Reviews.
+
+### How to get more Google reviews
+How do we earn more reviews without breaking the rules? Scripts, timing and the review link.
+
+### Responding to negative reviews
+How do we reply to a bad review safely? HIPAA-safe structure and six example replies.
+
+Visibility, AI and cost
+
+## Visibility, AI and cost.
+
+### Does ChatGPT recommend you?
+Does ChatGPT name our practice or a competitor? Ten prompts to test it yourself.
+
+### GBP statistics for dentists
+What do the numbers actually say? Every statistic we cite, with source and sample size.
+
+### What GBP optimization costs
+What should this cost? Published 2026 prices compared with a flat $49/$79 fix.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day, Monday–Friday. No card, no obligation — use it as your own checklist, or order the $49/$79 one-time fix from it. Full refund if no fixable work is delivered. Prefer to do it yourself? The $19 DIY kit is the 57-point audit plus review-reply and post templates.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+Where should a dentist start with Google Business Profile?
+Start by checking what patients see today: run the free checker, confirm the profile is claimed, then work the checklist in order — categories, hours, services, description, photos, reviews. Most practices find the basics take one sitting; reviews and posts are the ongoing part.
+
+Are these guides really free?
+Yes. The checker, checklist and every guide on this page are free with no email required. We sell two things if you want help: a $19 DIY kit with the full 57-point audit and templates, and a $49/$79 one-time done-for-you fix after a free audit.
+
+Will following these guides make us rank first on Google Maps?
+No guide can promise that, and ours do not. Google ranks local results on relevance, distance and prominence. Completing your profile removes the avoidable reasons patients pass you by; it does not buy a position, and Google says there is no way to pay for better local ranking.
+
+Who writes these guides?
+SnapFoldCo, a branch of Xarish Business Solutions, operating remotely from Pakistan and serving US dental and optometry practices. We have no clients yet and claim none; statistics are attributed to their sources so you can check them.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Free Google Business Profile checker
+Score your listing out of 100 in two minutes.
+
+### GBP checklist for dentists
+30 checks, grouped the way patients look at them.
+
+### What GBP optimization costs
+Published prices, compared honestly.
+
+### About SnapFoldCo
+Who we are, where we operate, and our honest limits.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/google-business-profile-statistics-dentists
+Statistics · For US dental practices
+
+# Google Business Profile Statistics for Dentists
+
+Every statistic we cite on this site, in one place — with source, date and sample size, so you can check our homework.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: 55.2% of US dentist profiles are unclaimed (Suff Digital, Sep 2026, 23,164 profiles); 97% of consumers read local reviews and 47% will not use a business with fewer than 20 (BrightLocal, Feb 2026, 1,002 US adults); 45% used AI tools for local recommendations, up from 6%. Full tables below.
+
+Unclaimed profiles
+
+## How many dentist profiles are unclaimed?
+
+An unclaimed profile is a listing nobody at the practice controls: hours can be wrong, photos missing, reviews unanswered, and anyone can suggest edits. Dentistry has the worst rate of any local category studied.
+
+StatisticSourceWhat it means for a dentist
+
+| 55.2% of dentist Google Business Profiles are unclaimed | Suff Digital, September 2026 — 23,164 US profiles analysed | More than half of dental listings have no owner managing them. Claiming yours is the single highest-leverage free step.
+
+| 28% of all US Google Business Profiles are unclaimed | Suff Digital, September 2026 — 23,164 US profiles | Dentists are roughly twice as likely to be unclaimed as the average US business.
+
+| Median reviews: 1 (unclaimed) vs 28 (claimed) | Suff Digital, September 2026 — 23,164 US profiles | Claimed practices accumulate reviews; unclaimed ones sit near zero, where patients stop trusting the listing.
+
+Check yours with our unclaimed profile guide — claiming is free and owner-only.
+
+Reviews
+
+## What do patients expect from reviews?
+
+StatisticSourceWhat it means for a dentist
+
+| 97% read reviews for local businesses | BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults, Feb 2026 | Reviews are not a side detail; they are how nearly every patient decides.
+
+| 47% will not use a business with fewer than 20 reviews | BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults | Below 20 reviews, almost half of patients rule you out before calling. The claimed-profile median of 28 clears that bar; the unclaimed median of 1 does not.
+
+| 74% look for reviews from the last 3 months | BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults | A burst of old reviews is not enough. A steady trickle beats a one-time push — and incentives for positive reviews are banned by the FTC rule in force since October 2024.
+
+Source: BrightLocal Local Consumer Review Survey. Build the habit with our ethical review guide.
+
+Ranking factors
+
+## What actually drives local ranking?
+
+Google's own explanation is three factors: relevance (how well the profile matches the search), distance (how far the practice is from the searcher) and prominence (how well known the business is, including reviews and listings across the web). Google also states there is no way to pay for better local ranking. Expert surveys estimate the weights — treat them as informed opinion, not Google data:
+
+StatisticSourceWhat it means for a dentist
+
+| Local pack: GBP signals 32%, reviews 20%, on-page 15%, links 8% | Whitespark / BrightLocal Local Search Ranking Factors 2026 — 47 experts, Nov 2025 | The profile itself and reviews together outweigh everything else experts can measure. Distance is real but not something you can buy your way around.
+
+| AI search visibility: on-page 24%, reviews 16%, citations 13%, links 13%, GBP 12% | Whitespark / BrightLocal Local Search Ranking Factors 2026 — 47 experts, Nov 2025 | For AI answers, your website content and consistent listings matter more than the profile alone — which is why services pages and accurate details everywhere count.
+
+AI recommendations
+
+## Are patients asking AI for dentists?
+
+StatisticSourceWhat it means for a dentist
+
+| 45% used AI tools for local recommendations, up from 6% a year earlier | BrightLocal, February 2026 — 1,002 US adults | AI recommendation went from niche to mainstream in a year. If ChatGPT cannot verify your practice, it names a competitor it can.
+
+| ChatGPT is the most-used tool at 31% | BrightLocal, February 2026 — 1,002 US adults | Test what it says about you with the ten prompts in our ChatGPT guide.
+
+| Google Q&A retired; Ask Maps answers from profile, reviews and website | Google — Q&A API discontinued 3 November 2025 | The answers patients used to read in Q&A are now AI-written from your listing, reviews and site. Complete, accurate fields are the raw material.
+
+Cost
+
+## What does fixing this cost?
+
+StatisticSourceWhat it means for a dentist
+
+| $350–$650 one-time GBP setup | Published freelancer/specialist prices, checked 15 December 2026 | The going rate for a one-time setup elsewhere.
+
+| $400 setup + $200/month management | Published agency price, checked 15 December 2026 | Setup plus a management retainer.
+
+| From $800/month dental local SEO; median entry $799/month | Published agency prices and a 5-agency tally, checked 15 December 2026 | Retainers bundle the profile with website SEO and content — worth it for growth, overkill for a neglected listing.
+
+| $49 first five clients / $79 one-time (SnapFoldCo) | Our pricing — free audit first, full refund if no fixable work | Deliberately below market because the scope is the profile only. Full comparison in the cost guide.
+
+How to cite this page: link to it and name the original source (Suff Digital, BrightLocal, Whitespark) with its date and sample size, as shown in each row. We update figures when newer editions publish and date every change.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day, Monday–Friday. No card, no obligation — use it as your own checklist, or order the $49/$79 one-time fix from it. Full refund if no fixable work is delivered. Prefer to do it yourself? The $19 DIY kit is the 57-point audit plus review-reply and post templates.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+What percentage of dentist Google profiles are unclaimed?
+55.2%, according to Suff Digital's September 2026 analysis of 23,164 US Google Business Profiles — the highest unclaimed rate of any local category studied, against 28% across all US profiles.
+
+How many Google reviews does a dental practice need?
+There is no official threshold, but BrightLocal's 2026 survey of 1,002 US adults found 47% will not use a business with fewer than 20 reviews, and 74% look for reviews from the last three months. The median claimed dentist profile has 28 reviews (Suff Digital, Sep 2026).
+
+What is the biggest local ranking factor?
+Google names relevance, distance and prominence. In the Whitespark/BrightLocal 2026 expert survey (47 experts, Nov 2025), Google Business Profile signals were weighted 32% for the local pack and reviews 20% — expert opinion, not Google data.
+
+Can I cite these statistics?
+Yes — please cite the original source with its date and sample size as shown in each table row, and link here if useful. We date every update and replace figures when newer editions publish.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Unclaimed Google profile?
+Check, claim and fix yours in the first hour.
+
+### How to get more Google reviews
+The ethical system behind the 20-review bar.
+
+### Does ChatGPT recommend you?
+Test the 45% AI-recommendation shift on your practice.
+
+### What GBP optimization costs
+The cost table behind the last section.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/google-business-profile-description-examples-dentists
+Examples · For US dental practices
+
+# Google Business Profile Description Examples for Dentists
+
+What to write in the 750-character “From the business” field — the rules, a five-block structure, and four counted examples.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: you get 750 characters, no links, no prices or offers, and no keyword stuffing. Say who you treat, what you offer, what makes you different and how to book — in that order. Four adaptable examples are below, each counted against the limit.
+
+The rules
+
+## What does Google allow in the description?
+
+The description is the “From the business” paragraph on your profile. Google gives you up to 750 characters — characters, not words, and spaces count — roughly 110–130 words. Google's help pages say to include what you offer, what makes you different and how long you have been in business. The same guidelines forbid:
+
+Links of any type — no website, booking page or social links, and no URLs or HTML. Your website belongs in the website field.
+
+Promotions, prices and sales as the focus — Google's own examples of what not to write are along the lines of “Everything on sale” or “Best in town for $5”. Offers belong in Google Posts, which are built to expire.
+
+Keyword stuffing and gimmicks — repeated city names, treatment lists written for search engines, misspellings or distracting characters can get the description rejected or edited.
+
+Write for the patient deciding between you and the practice down the road. Since Google retired profile Q&A (API discontinued 3 November 2025), its Ask Maps AI answers draw on your profile, reviews and website — a clear description is now raw material for those answers too.
+
+Structure
+
+## How should a dentist description be structured?
+
+Five blocks, in the order a patient reads:
+
+Who you are — practice name, type of practice, who you treat (families, children, cosmetic, emergencies).
+
+What you offer — your main services in plain words patients search for: cleanings, implants, aligners, whitening, emergency care.
+
+What makes you different — sedation for nervous patients, Saturday hours, digital previews, languages spoken, free parking. Only claims that are true.
+
+Practical reassurance — insurance accepted, new patients welcome, payment plans, accessibility.
+
+How to start — call or book online. No link or phone number in the text; the profile buttons do that job.
+
+Aim for 600–750 characters so the field looks complete without crowding the limit. Put the most useful sentence first: on mobile, patients may only see the opening lines before deciding to call.
+
+Examples
+
+## Four copy-ready dentist descriptions.
+
+Adapt these — do not paste them unchanged. Every fact (services, hours, insurance, parking) must be true for your practice, and your practice name must match your signage and website.
+
+### General family practice
+
+Riverside Dental is a family dental practice offering checkups, cleanings, fillings, crowns, whitening and same-day emergency appointments for adults and children. Our team explains every treatment option and cost before we begin, and we keep early-morning and Saturday hours for patients who cannot miss work or school. New patients are welcome, most insurance plans are accepted, and nervous patients can ask about gentle sedation options. Free parking is available behind the building, and our office is fully wheelchair accessible. Call or book online to schedule your first visit.
+
+585 of 750 characters. Replace the name, services, hours and details with your own — never copy another practice's facts.
+
+### Cosmetic-focused practice
+
+Brightpath Cosmetic Dentistry focuses on smile design: porcelain veneers, professional whitening, clear aligners and complete smile makeovers, alongside general dentistry for the whole family. Every cosmetic plan starts with a consultation and digital preview, so you can see the expected result before committing to treatment. We use conservative, tooth-preserving techniques and explain timelines and costs in writing at every step. Evening appointments are available twice a week, and payment plans can be arranged for larger treatment plans.
+
+545 of 750 characters. Replace the name, services, hours and details with your own — never copy another practice's facts.
+
+### Pediatric practice
+
+Little Oaks Pediatric Dentistry cares for infants, children and teens in a calm, friendly office designed for young patients. We offer first dental visits, cleanings, fluoride treatments, sealants, tooth-coloured fillings and gentle care for children with special healthcare needs. Parents are welcome to stay with their child during treatment, and our team explains each step in words children understand. We accept most insurance plans, offer after-school appointments, and reserve same-day slots for dental emergencies.
+
+522 of 750 characters. Replace the name, services, hours and details with your own — never copy another practice's facts.
+
+### Emergency-focused practice
+
+CityCare Dental provides same-day emergency dental care for tooth pain, broken or knocked-out teeth, lost fillings and swelling, alongside routine checkups, cleanings and restorative treatment. We keep emergency appointments open every weekday and Saturday morning, and we will always explain your options and the cost before treatment begins. Most insurance plans are accepted, and transparent self-pay pricing is available for patients without cover. If you are in pain, call us first thing in the morning and we will do our best to see you the same day.
+
+556 of 750 characters. Replace the name, services, hours and details with your own — never copy another practice's facts.
+
+Mistakes
+
+## What mistakes get descriptions rejected?
+
+A web address, booking link or “link in bio” wording anywhere in the text.
+
+A price, discount or limited-time offer as the headline.
+
+The same keyword repeated for every suburb you want to rank in.
+
+Superlatives you cannot support (“best dentist in Texas”) instead of specifics.
+
+Two vague sentences about passion and quality that tell a stranger nothing.
+
+After saving, check the live profile on Maps: edits can take time to appear, and Google may adjust wording that breaks the guidelines. The description is one field of the full fix — categories, services, hours and photos carry at least as much weight, as the checklist shows.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day, Monday–Friday. No card, no obligation — use it as your own checklist, or order the $49/$79 one-time fix from it. Full refund if no fixable work is delivered. Prefer to do it yourself? The $19 DIY kit is the 57-point audit plus review-reply and post templates.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+How long can a Google Business Profile description be?
+Up to 750 characters, spaces included — roughly 110 to 130 words. Aim for 600 to 750 so the field reads complete with a little room for later edits.
+
+Can I put my website link or prices in the description?
+No. Google's guidelines allow no links of any type in the description and say not to focus on promotions, prices or sales. Put your website in the website field and offers in Google Posts.
+
+Should I list every treatment in the description?
+Name your main services in plain words, then list every treatment properly in the services section, where each can have its own description. The description persuades; the services list informs.
+
+Does the description affect ranking?
+It is part of a complete, relevant profile, and since Q&A was retired it also feeds Google's Ask Maps AI answers. It will not outrank distance and reviews on its own, and nobody can guarantee a position.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Services list for dentists
+Every treatment, worded the way patients read.
+
+### Categories for dentists
+The relevance gate above the description.
+
+### Google Posts examples
+Where offers actually belong.
+
+### GBP checklist for dentists
+The description in context, field by field.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/google-business-profile-services-list-dentists
+Examples · For US dental practices
+
+# Google Business Profile Services List for Dentists
+
+Every treatment worth listing, worded the way patients actually read — plus when to show prices and when not to.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: list every treatment you genuinely provide, each with a one- or two-sentence plain-English description; add prices only where they are truly fixed. Categories say what your practice is, services say what you do — you need both, and they must match your website.
+
+Services vs categories
+
+## What is the difference between services and categories?
+
+Categories say what your practice is — one primary category plus up to nine secondary categories, chosen from Google's fixed list. Services say what you do: the individual treatments under each category, in your own words, each with a short description and, where you choose, a price. The primary category decides which searches you can appear for at all (see our categories guide); the services list convinces the patient who found you, and gives Google's Ask Maps AI concrete facts to answer with.
+
+List every treatment you genuinely provide — and only those. A service you do not offer creates calls you cannot take and reviews you do not want.
+
+The list
+
+## Which services should a dentist list?
+
+Start from this core list and delete anything you do not provide. Wording is written the way patients read: plain, specific, no jargon, no promises.
+
+ServicePlain-English description example
+
+| Dental checkup and cleaning | A full examination, professional cleaning and polish, with X-rays where needed and a clear plan for anything we find.
+
+| Emergency dental care | Same-day appointments for tooth pain, broken teeth, lost fillings and swelling. Call early and we will do our best to see you today.
+
+| Dental implants | Permanent replacement for missing teeth, from assessment and placement to the final crown, with costs explained before treatment.
+
+| Clear aligners | Discreet teeth straightening with removable aligners, planned digitally so you can preview the expected result.
+
+| Teeth whitening | Professional whitening for a brighter smile in one visit, or take-home trays with guidance from our team.
+
+| Crowns and bridges | Strong, natural-looking crowns and bridges to repair damaged teeth and replace missing ones.
+
+| Children's dentistry | Gentle first visits, cleanings, fluoride and sealants for infants, children and teens, with parents welcome throughout.
+
+| Sedation dentistry | Relaxation options for nervous patients, discussed at your consultation so treatment feels calm and manageable.
+
+| Veneers | Thin porcelain veneers to correct chips, gaps and discolouration as part of a planned smile makeover.
+
+| Root canal treatment | Pain-relieving treatment to save an infected tooth, using modern techniques and proper anaesthesia.
+
+| Dentures | Full and partial dentures fitted for comfort and a natural appearance, with adjustments included.
+
+| Gum treatment | Assessment and treatment for bleeding, sore or receding gums, with a home-care plan to keep them healthy.
+
+Specialists should lead with their specialty services — orthodontists with braces and aligners, endodontists with root canal treatment, oral surgeons with extractions and implants — under the matching primary category.
+
+Prices
+
+## Should I add prices to services?
+
+Where a price is genuinely fixed — a new-patient checkup and cleaning, a whitening session, an emergency consultation — adding it removes the most common reason patients hesitate to call. Where cost depends on assessment, as with implants or smile makeovers, leave the price off rather than publish a “from” figure you cannot honour; your description can say costs are explained before treatment begins.
+
+Whatever you publish must be current. A stale price is worse than no price: it turns a booking into an argument at the front desk.
+
+Keeping it accurate
+
+## How do I keep the services list working?
+
+Match the website. Service names, insurance accepted and opening hours should agree across your profile, website and directories — inconsistency makes both patients and AI tools trust you less.
+
+Review quarterly. New associate, new treatment, dropped service: update the list the week it changes, not at year-end.
+
+Write for questions. Since Q&A was retired, Ask Maps answers from your profile, reviews and website. Services that answer “do they do sedation?”, “do they see children?”, “same-day emergencies?” in plain words are the ones that get quoted.
+
+Do not stuff. One entry per real treatment. Ten near-duplicate whitening services read as spam to patients and to Google.
+
+Services are one field of the complete profile. The free checker scores the rest in two minutes.
+
+By practice type
+
+## Which services lead for specialists?
+
+The table above is a general-practice core. Specialists should reorder, not just add: the services matching your primary category come first, because they answer the search that found you.
+
+Orthodontist: braces for teens and adults, clear aligners, retainers, early orthodontic assessment for children.
+
+Endodontist: root canal treatment, root canal retreatment, cracked-tooth assessment, emergency endodontic care.
+
+Periodontist: gum disease treatment, gum grafting, dental implants, deep cleaning (scaling and root planing) explained in plain words.
+
+Oral surgeon: wisdom tooth removal, surgical extractions, dental implants, bone grafting.
+
+Pediatric dentist: first visits, fluoride, sealants, tooth-coloured fillings, care for children with special healthcare needs.
+
+Cosmetic-focused: veneers, whitening, aligners, smile makeover consultation with digital preview.
+
+Multi-location groups should keep service wording identical across locations unless a treatment genuinely differs by site — consistency is what lets patients, Google and AI tools describe you accurately everywhere.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day, Monday–Friday. No card, no obligation — use it as your own checklist, or order the $49/$79 one-time fix from it. Full refund if no fixable work is delivered. Prefer to do it yourself? The $19 DIY kit is the 57-point audit plus review-reply and post templates.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+How many services should a dental practice list?
+Every treatment you genuinely provide — for most general practices that is ten to fifteen entries. Quality of wording matters more than count; near-duplicates read as spam.
+
+What is the difference between categories and services?
+Categories come from Google's fixed list (one primary, up to nine secondary) and decide which searches you can appear for. Services are your own list of treatments with descriptions, and they persuade the patient who found you.
+
+Should I put prices on Google Business Profile services?
+Only where the price is fixed and current, such as a checkup or whitening session. For assessment-based treatment like implants, leave prices off and say costs are explained before treatment.
+
+Can I list a service we are planning to offer soon?
+No. List only what a patient can book today. Add the service the week it launches, and remove services you stop providing.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Categories for dentists
+Pick the primary category these services sit under.
+
+### Description examples
+The 750-character paragraph above the services.
+
+### GBP checklist for dentists
+Services in the full field-by-field list.
+
+### Does ChatGPT recommend you?
+Clear services are what AI answers quote.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/google-posts-for-dentists-examples
+Examples · For US dental practices
+
+# Google Posts for Dentists: 10 Examples
+
+What to post, how often, and ten examples you can adapt today — offers belong here, not in your description.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: post at least monthly, weekly if you can sustain it, rotating new-patient, service, team, hours and thank-you posts with a real photo and one clear button. Ten copy-ready examples are below; offers and prices belong in posts, where Google allows them.
+
+Cadence
+
+## How often should a dentist post on Google?
+
+Once a month is the minimum that keeps a profile looking alive; weekly is better if you can sustain it without filler. Posts are the one place offers and prices belong — unlike the description, where Google forbids promotional focus — and they show patients (and Google) that the practice is active. A profile whose last post is two years old reads as abandoned, however good the dentistry.
+
+Batch them: one sitting a month produces four posts. Rotate the types below so the feed never becomes four discount announcements in a row.
+
+Examples
+
+## Ten copy-ready Google Posts for dentists.
+
+Adapt names, hours and details to your practice. Keep each post to one idea, end with one clear action, and attach a real photo of your practice or team — stock smiles underperform honest ones.
+
+### New patients welcome
+
+New to the area, or overdue for a checkup? We are welcoming new patients this month, with early-morning and Saturday appointments for busy schedules. Your first visit includes a full examination, cleaning and a clear plan for anything we find — explained before we begin. Tap Call or Book to reserve your spot.
+
+### Teeth whitening
+
+Thinking about a brighter smile for photos, a wedding or just yourself? Professional whitening at our practice is completed in one visit, with results explained honestly at your consultation. Book a whitening assessment this week.
+
+### Emergency slots
+
+Tooth pain rarely waits for a convenient moment. We keep same-day emergency appointments open every weekday for pain, broken teeth and lost fillings. If you wake up in pain, call us first thing and we will do our best to see you today.
+
+### Holiday hours
+
+Holiday hours update: we will be closed on the public holiday and open as usual the following day. Emergency patients can call the practice number for guidance. Wishing all our patients a restful break — see you soon.
+
+### Meet the team
+
+Meet Dr [Name], who leads our general and cosmetic dentistry. Patients value her calm explanations and conservative approach — no treatment is recommended without the options and costs in writing first. Say hello at your next checkup.
+
+### Insurance accepted
+
+A question we hear every week: which insurance do we accept? We work with most major plans and will check your cover before treatment, so there are no surprises. Call the front desk with your plan details and we will confirm what is covered.
+
+### Children's dentistry
+
+First dental visits should feel easy. Our children's appointments are gentle, unhurried and parent-friendly, with fluoride and sealants to protect young teeth. After-school slots are available — book your child's checkup today.
+
+### Dental implants
+
+Missing a tooth and tired of avoiding certain foods? Dental implants replace the root and crown for a fixed, natural-feeling result. Book an implant consultation and we will assess suitability and explain the full cost before you decide.
+
+### Thank you for reviews
+
+Thank you to every patient who took a minute to review us this month. Your kind words help neighbours find a dentist they can trust, and your honest feedback helps us improve. We read and reply to every review.
+
+### Seasonal reminder
+
+Benefits reset reminder: many dental plans renew at the start of the year, and unused cover does not roll over. If you have treatment planned, book before the rush so we can schedule it in good time.
+
+Our $19 DIY kit includes 8 further post templates with the full 57-point audit, if you want a deeper bench.
+
+Photos and buttons
+
+## What photo and button should each post use?
+
+Photo: a real, bright, landscape photo of the practice, team or treatment room. Avoid text-heavy graphics; the post text carries the message.
+
+Button: match the intent — Book for appointments, Call for emergencies, Learn more for guides. One button, one action.
+
+Offer posts: use the offer format with real start and end dates, and honour the terms exactly as written.
+
+Event posts: open evenings, school-holiday children's weeks and community events belong here, with dates.
+
+Rules
+
+## What should dentists never post?
+
+Patient photos or stories without written consent — and never anything that identifies a patient's treatment.
+
+Before-and-after claims that imply guaranteed results.
+
+Fake urgency (“only 2 slots left” every week) or prices you will not honour.
+
+Keyword-stuffed suburb lists. Write for the patient reading it.
+
+Anything asking for reviews in exchange for a reward — incentives conditioned on positive reviews breach the FTC rule in force since October 2024, and Google bans review gating.
+
+Posts support the profile; they do not replace it. Categories, services, hours and reviews carry more weight — start with the checklist if those are unfinished.
+
+Monthly calendar
+
+## What does a month of posts look like?
+
+Four posts, one sitting, no repetition:
+
+WeekPost typeExample above
+
+| 1 | Access | New patients welcome, or emergency slots
+
+| 2 | Service | Whitening, implants or children's dentistry
+
+| 3 | Trust | Meet the team, insurance accepted, review thank-you
+
+| 4 | Timely | Holiday hours or seasonal benefits reminder
+
+Photograph the practice once a quarter — reception, treatment rooms, team at work (with consent, no identifiable patients) — and you will never be short of honest images. Reuse is fine; a real photo repeated beats a stock smile every time.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day, Monday–Friday. No card, no obligation — use it as your own checklist, or order the $49/$79 one-time fix from it. Full refund if no fixable work is delivered. Prefer to do it yourself? The $19 DIY kit is the 57-point audit plus review-reply and post templates.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+How often should a dental practice post on Google?
+Monthly at minimum, weekly if sustainable. Consistency beats bursts: four posts batched in one monthly sitting keeps the profile visibly active.
+
+Can I put offers and prices in Google Posts?
+Yes — posts are the correct place for offers, unlike the description where promotional focus is forbidden. Use the offer format with real dates and honour the terms.
+
+What photo works best on a Google Post?
+A real, bright landscape photo of your practice, team or treatment rooms. Avoid stock imagery and text-heavy graphics.
+
+Do Google Posts improve ranking?
+They signal an active, complete profile and give patients a reason to choose you, but categories, reviews, distance and prominence carry more weight. Nobody can guarantee a ranking outcome from posting.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Description examples
+Where offers do not belong — and what does.
+
+### How to get more Google reviews
+The thank-you post, done within the rules.
+
+### $19 DIY kit
+8 more post templates with the 57-point audit.
+
+### GBP checklist for dentists
+Posts in the full profile picture.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/how-to-get-more-google-reviews-dentist
+Reviews · For US dental practices
+
+# How to Get More Google Reviews as a Dentist
+
+Pass the 20-review bar and keep reviews recent — with scripts, timing and the rules that keep you safe.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: ask every patient, the same way, at checkout after a good visit, with a one-tap review link by text and a QR code at reception — then reply to every review. No incentives, no gating, no fake reviews: 47% of consumers will not use a business with fewer than 20 reviews (BrightLocal 2026), so steady beats clever.
+
+Why it matters
+
+## Why do reviews decide who gets the call?
+
+BrightLocal's Local Consumer Review Survey 2026 (1,002 US adults, February 2026) found 97% read reviews for local businesses, 47% will not use a business with fewer than 20 reviews, and 74% look for reviews from the last three months. Suff Digital's September 2026 analysis of 23,164 US profiles found the median claimed dentist profile has 28 reviews — above that bar — while the median unclaimed profile has 1. Reviews are also weighted 20% in the local pack in the Whitespark/BrightLocal 2026 expert survey (47 experts, Nov 2025; expert opinion, not Google data).
+
+The goal is therefore specific: pass 20 reviews, then keep a steady trickle so recent reviews always exist. That is a system, not a campaign.
+
+The system
+
+## How do I get more Google reviews ethically?
+
+Ask at the right moment. At checkout after a good visit, while relief and gratitude are fresh — not days later by surprise. The front desk asks; the dentist can plant the seed chairside: “If we looked after you well today, a Google review really helps other patients find us.”
+
+Make it one tap. Use your profile's direct review link in a text or email, and a QR code at reception and on appointment cards. Every extra step halves completion.
+
+Ask everyone, the same way. Asking only happy patients — or filtering unhappy ones away from Google — is review gating, which Google bans. One honest ask, to all.
+
+Reply to every review. Thank reviewers by first name where shown, never confirm anyone is a patient or mention treatment (HIPAA), and answer criticism calmly with an invitation to contact the practice. Our negative-review guide has copy-ready replies.
+
+Track weekly. Count, average and date of latest review on one line in a spreadsheet. What gets counted gets maintained.
+
+Scripts
+
+## What exactly should we say and send?
+
+### Front-desk script
+
+“We're glad today went well. If you have a minute, a Google review helps other patients in the area find us — I can text you the direct link so it takes one tap. Honest feedback either way helps us improve.”
+
+### Text message (same day)
+
+Hi [First name], thanks for visiting [Practice] today. If we looked after you well, a short Google review would mean a lot and helps neighbours find us: [review link]. Thank you!
+
+### Email (next day)
+
+Subject: Thank you for your visitHi [First name], thank you for choosing [Practice]. If you were happy with your care, we would be grateful for a Google review — it is how most new patients find us: [review link]. If anything fell short, please reply to this email and tell us directly so we can put it right. — The [Practice] team
+
+### Reception QR sign
+
+Enjoyed your visit? Scan to review us on Google — it takes a minute and helps other patients find care they can trust.
+
+Note the shape of every script: thanks, one link, no reward, no steering. That shape is what keeps you inside the rules.
+
+The rules
+
+## What review practices are banned?
+
+Fake reviews — written by staff, family, agencies or bots. Banned by Google and by the FTC rule in force since October 2024.
+
+Incentives for positive reviews — discounts, gifts or prize entries conditioned on a good review. Also banned by the FTC rule.
+
+Review gating — screening patients and sending only happy ones to Google. Banned by Google; ask everyone the same way.
+
+Confirming patient status in replies — a HIPAA risk. Reply as if to a member of the public, never referencing treatment.
+
+Shortcuts here are the fastest route to removed reviews or a suspended profile. The steady system above is slower for a month and faster forever after.
+
+First twenty
+
+## How do I reach my first 20 reviews?
+
+If you are starting near zero — the median unclaimed dentist profile has 1 review (Suff Digital, September 2026) — the arithmetic is kinder than it looks. A practice seeing fifteen patients a day that asks everyone, the same way, with a one-tap link, needs only a small fraction to act each week to pass 20 within a couple of months, without a single incentive or shortcut.
+
+Week 1: claim the profile if needed, set up the direct review link, QR code at reception, and the text template.
+
+Weeks 2–8: front desk asks at every checkout; same-day text to every patient who consents to messages; reply to every review within a few days.
+
+Ongoing: weekly count check; if the latest review is older than a month, the ask has slipped — fix the habit, not the patients.
+
+Do not import reviews from other platforms, ask family to pose as patients, or offer anything in return. Apart from breaking FTC and Google rules, manufactured reviews read as manufactured — and 97% of consumers reading them (BrightLocal, 2026) have seen it all before.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day, Monday–Friday. No card, no obligation — use it as your own checklist, or order the $49/$79 one-time fix from it. Full refund if no fixable work is delivered. Prefer to do it yourself? The $19 DIY kit is the 57-point audit plus review-reply and post templates.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+How many Google reviews does a dentist need?
+BrightLocal's 2026 survey (1,002 US adults) found 47% will not use a business with fewer than 20 reviews and 74% look for reviews from the last three months. Aim to pass 20, then maintain a steady trickle.
+
+Can I offer a discount for a Google review?
+No. Incentives conditioned on positive reviews are banned by the FTC rule in force since October 2024, and Google bans review gating. Ask honestly, with no reward attached.
+
+When is the best time to ask for a review?
+At checkout after a good visit, followed by a same-day text with the direct review link. Ask everyone the same way — filtering by happiness is gating.
+
+Should I reply to positive reviews too?
+Yes, briefly and by name where shown, without confirming patient status or treatment. Replies show future patients an attentive practice and complete the loop for the reviewer.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Responding to negative reviews
+HIPAA-safe replies for the hard ones.
+
+### GBP statistics for dentists
+The review numbers behind this guide.
+
+### Unclaimed Google profile?
+You cannot reply to reviews until you claim the profile.
+
+### Google Posts examples
+Thank reviewers publicly, within the rules.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ
+
+
+---
+
+Source: https://snapfoldco.com/google-business-profile-suspended-dentist
+Help · For US dental practices
+
+# Google Business Profile Suspended? A Dentist Guide
+
+Fix the cause first, then appeal once with matching evidence — the order that gives reinstatement its best chance.
+
+Updated 15 December 2026 · SnapFoldCo
+
+The short answer: read the restriction reason in Google's appeals tool, make the profile fully compliant (real name, real address, correct category, no duplicates), gather registration, licence, tax or utility documents that match the profile exactly, then submit one appeal with evidence attached. Google says reviews can take up to five business days; nobody can guarantee the outcome.
+
+Diagnosis
+
+## Why was our Google Business Profile suspended?
+
+A suspension means Google has restricted the profile for a guideline or policy issue. In a soft suspension the listing may still appear in Search and Maps but you cannot manage it; in a hard suspension the listing is removed from view entirely. Either way, patients stop finding a practice they can trust, and the fix is the same order of operations: correct the cause first, then appeal once, with evidence.
+
+Common causes for dental practices:
+
+Keyword-stuffed business name — “Best Emergency Dentist in [City]” instead of the real-world name on your signage.
+
+Address problems — a virtual office, PO box, home address presented as a staffed location, or an address that does not match your documents.
+
+Duplicate profiles — two listings for one location splitting signals and breaking the one-profile rule.
+
+Wrong or misleading category — claiming a specialty the practice does not provide.
+
+Sudden edits — name, address or category changed repeatedly in a short window, or by an account Google does not trust.
+
+Fix first
+
+## What should I fix before appealing?
+
+Read the reason. Sign in with the account that manages the profile and open Google's appeals tool — it shows the restriction reason and links the policy Google says was broken. Appeal the reason shown, not the one you guess.
+
+Make the profile compliant. Real business name exactly as on signage, real staffed address, correct primary category, duplicates removed, hours and phone accurate. Do not create a replacement profile while suspended — duplicates stall reinstatement and the new listing is likely to be suspended too.
+
+Gather evidence before opening the form. Google names four document types: official business registration, a business licence, tax certificates, and utility bills for the business (electricity, phone, water, cable or internet). The business name and address on every document must match the profile. Clear photos of permanent signage showing the practice name help.
+
+Write a short, factual explanation. What was wrong, what you corrected, and that the profile now follows the guidelines. No keyword lists, no emotion, no promises about ranking.
+
+Appeal
+
+## How do I submit the reinstatement appeal?
+
+Use Google's official Business Profile appeals tool at support.google.com/business/workflow/13569690, signed in with the Google account that owns or manages the profile — not a personal account that was never added as a manager. Select the suspended profile, choose the moderation decision, attach your evidence inside the form, confirm it is attached, and submit. Keep the case ID Google gives you.
+
+An appeal can generally be submitted once per decision, which is why fixing first matters more than speed. If the appeal is denied, Google allows an additional review with evidence you did not include the first time — new proof, not the same files resent.
+
+Timeline, honestly: Google's documentation says appeal reviews can take up to five business days, and backlogs happen. Anyone promising reinstatement in 24 hours, or guaranteeing the outcome, is selling something Google does not offer. While you wait, do not submit duplicate appeals; check status in the appeals tool.
+
+Prevention
+
+## How do I stop it happening again?
+
+Keep the name exactly as it appears on signage, website and paperwork — no cities, treatments or superlatives added.
+
+One profile per location; merge or remove duplicates instead of creating new ones.
+
+Primary category = what the practice principally is; secondary categories only for services genuinely provided.
+
+Owner account held by the practice, not a former employee or agency; review who has manager access quarterly.
+
+Make edits one at a time and let them settle; avoid repeated name/address/category changes in a short window.
+
+Never buy reviews or gate them — review manipulation is its own suspension risk.
+
+Once reinstated, work the checklist to bring the whole profile up to standard, and confirm it is properly claimed under an account the practice controls.
+
+While you wait
+
+## What should I do while the appeal is pending?
+
+Do not submit duplicate appeals or create a replacement profile; both slow reinstatement down.
+
+Keep the website accurate. Patients who search your name may land on your site instead — hours, phone and booking must be correct there, with the same name and address as the profile.
+
+Answer the phone as the practice. Suspension affects the listing, not your ability to treat patients; make sure directories and your website carry the right number.
+
+Prepare the additional review. If denied, you will need evidence you did not include first time — lease, DBA certificate, clearer signage photos. Gather it now, calmly.
+
+Ignore reinstatement spam. Unsolicited callers promising to restore your listing for a fee are not Google. The official route is the appeals tool, and it is free.
+
+### Free audit first. Then decide.
+
+Send your practice name and Google Maps link and we email a 1-page audit within one business day, Monday–Friday. No card, no obligation — use it as your own checklist, or order the $49/$79 one-time fix from it. Full refund if no fixable work is delivered. Prefer to do it yourself? The $19 DIY kit is the 57-point audit plus review-reply and post templates.
+
+Get the free audit → Score my profile first
+
+Questions
+
+## Straight answers, before you ask.
+
+What is the difference between soft and hard suspension?
+In a soft suspension the listing may still show in Search and Maps but you cannot manage it; in a hard suspension it is removed from view. Both need the cause fixed and an appeal through Google's appeals tool.
+
+Should I create a new profile while suspended?
+No. Duplicate profiles break Google's one-profile-per-business rule, stall reinstatement, and the new listing is likely to be suspended as well. Fix and appeal the original.
+
+What evidence does Google want for reinstatement?
+Google names official business registration, a business licence, tax certificates and utility bills for the business. The name and address on documents must match the profile; clear signage photos help.
+
+How long does a suspension appeal take?
+Google's documentation says up to five business days, with backlogs possible. Beware anyone guaranteeing reinstatement or a 24-hour fix — Google offers neither.
+
+Related guides
+
+## Keep going — these pair with this page.
+
+### Unclaimed Google profile?
+Ownership control prevents half of these problems.
+
+### Not showing on Google Maps?
+Suspension is one cause among several — diagnose first.
+
+### Categories for dentists
+A misleading category is a common trigger.
+
+### GBP checklist for dentists
+Bring the reinstated profile up to standard.
+
+More: All guides · Free profile checker · GBP checklist for dentists · ChatGPT dentist guide · $19 DIY kit · Pricing · FAQ

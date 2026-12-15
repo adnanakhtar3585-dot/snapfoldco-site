@@ -1,0 +1,65 @@
+# SnapFoldCo
+
+> SnapFoldCo is a one-time Google Business Profile (GBP) visibility fix for
+> US dental practices (optometrists next). One flat price, 48-hour turnaround,
+> no retainer, no ranking promise, no fake reviews.
+
+## Facts
+
+- Website: https://snapfoldco.com/
+- Service: Google Business Profile Visibility Fix
+- Audience: dentists and optometrists in the United States
+- Price: $49 one-time for the first 5 paying clients, then $79 one-time.
+  A free 1-page audit comes first; payment only after the audit, and only
+  if the audit shows fixable work.
+- Turnaround: 48 hours, Monday-Friday (Pakistan time, UTC+5)
+- Payment (website orders): direct Wise payment link, sent with the free audit; pay after the audit and before work starts. (Upwork orders are paid through Upwork escrow on Upwork — see the Upwork gig.) Stripe and PayPal are
+  not accepted (neither supports receiving payments from Pakistan, where
+  SnapFoldCo operates). No card details are taken on this website.
+- Refund: full refund if no fixable work is delivered.
+- Contact: contact@xarish.com
+- Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists and optometrists. No US office or phone number.
+- Guides hub: https://snapfoldco.com/guides — all free guides grouped by journey (check, fix basics, reviews, visibility/AI/cost). RSS: https://snapfoldco.com/feed.xml. Full text for AI tools: https://snapfoldco.com/llms-full.txt
+- Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists and optometrists. No US office or phone number.
+- Guides hub: https://snapfoldco.com/guides — all free guides grouped by journey (check, fix basics, reviews, visibility/AI/cost). RSS: https://snapfoldco.com/feed.xml. Full text for AI tools: https://snapfoldco.com/llms-full.txt
+- What the fix includes: business description, categories and services,
+  hours and holiday hours, appointment link, photo organisation and captions,
+  answers to common patient questions written into the description, services, website FAQ and Google Posts (we do not post or seed questions and answers on your Google Business Profile), replies to existing reviews, before/after report, 5-minute
+  walkthrough, handover checklist for owner-only steps.
+- What it does NOT include: claiming or verifying the profile (Google
+  requires the business owner to do this), fake reviews, review-gating,
+  ranking guarantees, monthly management.
+- Evidence cited on the site: Suff Digital, September 2026 — analysis of
+  23,164 US Google Business Profiles: 28% of US profiles are unclaimed,
+  55.2% of dentist profiles are unclaimed, median reviews 1 (unclaimed)
+  vs 28 (claimed).
+- The "Riverside Dental" listing shown on the site is a fictional sample,
+  not a real client. SnapFoldCo has no clients yet and claims none.
+
+## Pages
+
+- https://snapfoldco.com/ — Home: the fix, the problem, what is included,
+  how it works, pricing, FAQ preview, free audit form
+- https://snapfoldco.com/pricing — Pricing, payment, refund promise
+- https://snapfoldco.com/sample-audit — Sample 1-page audit (fictional
+  "Riverside Dental"): 11 of 11 fields need work, 10 fixable by SnapFoldCo,
+  1 owner-only (claiming/verification)
+- https://snapfoldco.com/faq — 16 questions answered directly
+- https://snapfoldco.com/privacy — Privacy policy
+- https://snapfoldco.com/terms — Terms of service
+- https://snapfoldco.com/google-business-profile-kit — $19 DIY kit: 57-point
+  audit, 10 review-reply templates, 8 post templates, 21-page PDF
+- https://snapfoldco.com/free-google-business-profile-checker — Free 15-point
+  self-check tool: score a dental Google Business Profile out of 100
+- https://snapfoldco.com/chatgpt-dentist-recommendations — How ChatGPT and
+  other AI tools recommend dentists, 10 test prompts, 7-step fix list
+  (BrightLocal 2026: 45% of US consumers used AI for local recommendations,
+  up from 6%; ChatGPT 31%; 1,002 US adults, Feb 2026). No recommendation
+  is promised or guaranteed.
+- https://snapfoldco.com/google-business-profile-checklist-dentists — 30-point
+  Google Business Profile checklist for dentists, grouped, with common mistakes
+- https://snapfoldco.com/google-business-profile-optimization-cost-dentists — What GBP optimization costs dentists: published 2026 freelancer/agency prices (checked 15 Dec 2026) vs $49/$79 one-time fix, no ranking guarantee
+- https://snapfoldco.com/dental-practice-not-showing-on-google-maps — Diagnostic for practices not showing on Google Maps: name vs near-me test, causes in fix order, distance stated as unfixable
+- https://snapfoldco.com/google-business-profile-categories-for-dentists — Primary GBP category by practice type, secondary categories only for real services, services-list mapping
+- https://snapfoldco.com/how-to-respond-to-negative-google-reviews-dentist — HIPAA-safe, FTC-compliant negative-review replies with six copy-ready examples; never confirm patient status
+- https://snapfoldco.com/unclaimed-google-business-profile-dentist — Unclaimed dentist profiles (Suff Digital Sep 2026: 55.2% unclaimed, median 1 vs 28 reviews), how to check, claim and fix in the first hour

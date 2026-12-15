@@ -1,0 +1,12 @@
+{
+  "name": "SnapFoldCo",
+  "short_name": "SnapFoldCo",
+  "description": "One-time Google Business Profile fixes and free guides for US dentists.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A1424",
+  "theme_color": "#0A1424",
+  "icons": [
+    { "src": "/icon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" }
+  ]
+}
