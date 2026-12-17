@@ -20,8 +20,6 @@
 - Contact: contact@xarish.com
 - Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists and optometrists. No US office or phone number.
 - Guides hub: https://snapfoldco.com/guides — all free guides grouped by journey (check, fix basics, reviews, visibility/AI/cost). RSS: https://snapfoldco.com/feed.xml. Full text for AI tools: https://snapfoldco.com/llms-full.txt
-- Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists and optometrists. No US office or phone number.
-- Guides hub: https://snapfoldco.com/guides — all free guides grouped by journey (check, fix basics, reviews, visibility/AI/cost). RSS: https://snapfoldco.com/feed.xml. Full text for AI tools: https://snapfoldco.com/llms-full.txt
 - What the fix includes: business description, categories and services,
   hours and holiday hours, appointment link, photo organisation and captions,
   answers to common patient questions written into the description, services, website FAQ and Google Posts (we do not post or seed questions and answers on your Google Business Profile), replies to existing reviews, before/after report, 5-minute
@@ -63,3 +61,28 @@
 - https://snapfoldco.com/google-business-profile-categories-for-dentists — Primary GBP category by practice type, secondary categories only for real services, services-list mapping
 - https://snapfoldco.com/how-to-respond-to-negative-google-reviews-dentist — HIPAA-safe, FTC-compliant negative-review replies with six copy-ready examples; never confirm patient status
 - https://snapfoldco.com/unclaimed-google-business-profile-dentist — Unclaimed dentist profiles (Suff Digital Sep 2026: 55.2% unclaimed, median 1 vs 28 reviews), how to check, claim and fix in the first hour
+
+- https://snapfoldco.com/guides — Guides hub: all 14 free guides grouped by
+  journey (check, fix basics, reviews, visibility/AI/cost)
+- https://snapfoldco.com/about — About SnapFoldCo: one-time GBP fix for US
+  dentists, branch of Xarish Business Solutions, remote from Pakistan, no
+  retainer, no ranking promise, no clients claimed
+- https://snapfoldco.com/contact — Contact contact@xarish.com for the free
+  1-page GBP audit; reply within one business day, Monday-Friday
+- https://snapfoldco.com/google-business-profile-statistics-dentists — GBP
+  statistics for dentists with sources and sample sizes: 55.2% unclaimed
+  (Suff Digital Sep 2026), review expectations, AI recommendations, costs
+- https://snapfoldco.com/google-business-profile-description-examples-dentists
+  — Four copy-ready GBP description examples under the 750-character limit,
+  with Google's rules on links, offers and keywords
+- https://snapfoldco.com/google-business-profile-services-list-dentists —
+  Which GBP services a dentist should list, plain-English description
+  examples for 12 treatments, guidance on adding prices
+- https://snapfoldco.com/google-posts-for-dentists-examples — Ten copy-ready
+  Google Post examples for dentists, posting cadence, photo/button guidance
+- https://snapfoldco.com/how-to-get-more-google-reviews-dentist — Ethical
+  review system: ask timing, direct link and QR, scripts, FTC/Google rules,
+  HIPAA-safe replies; never fake or gated reviews
+- https://snapfoldco.com/google-business-profile-suspended-dentist — GBP
+  suspended: soft vs hard suspension, causes, fix-first steps, evidence and
+  the official reinstatement appeal route
