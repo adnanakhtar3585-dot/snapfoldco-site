@@ -1,7 +1,7 @@
 # SnapFoldCo
 
 > SnapFoldCo is a one-time Google Business Profile (GBP) visibility fix for
-> US dental practices (optometrists next). One flat price, 48-hour turnaround,
+> US dental practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79). One flat price, 48-hour turnaround,
 > no retainer, no ranking promise, no fake reviews.
 
 ## Facts
@@ -13,9 +13,8 @@
   A free 1-page audit comes first; payment only after the audit, and only
   if the audit shows fixable work.
 - Turnaround: 48 hours, Monday-Friday (Pakistan time, UTC+5)
-- Payment (website orders): direct Wise payment link, sent with the free audit; pay after the audit and before work starts. (Upwork orders are paid through Upwork escrow on Upwork — see the Upwork gig.) Stripe and PayPal are
-  not accepted (neither supports receiving payments from Pakistan, where
-  SnapFoldCo operates). No card details are taken on this website.
+- Payment: The free audit needs no card and no call. If the audit shows fixable work and you want us to do it, you can pay through an escrow order on Fiverr or Upwork (we can set that up for you — ask us and we will send the order details), or by Wise: 50% to start and 50% on delivery. The price is $49 for the first 5 clients, then $79. Stripe and PayPal are not accepted (neither supports receiving payments to Pakistan, where SnapFoldCo operates). No card details are taken on this website.
+- Access: Access is by manager invite only: you add us as a manager on your Google Business Profile — we never ask for your owner credentials or password, and you can revoke our access at any time. Claiming and verifying the profile must be done by you as the owner; Google requires it, and your handover checklist walks you through those steps.
 - Refund: full refund if no fixable work is delivered.
 - Contact: contact@xarish.com
 - Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists and optometrists. No US office or phone number.
@@ -29,8 +28,7 @@
   ranking guarantees, monthly management.
 - Evidence cited on the site: Suff Digital, September 2026 — analysis of
   23,164 US Google Business Profiles: 28% of US profiles are unclaimed,
-  55.2% of dentist profiles are unclaimed, median reviews 1 (unclaimed)
-  vs 28 (claimed).
+  55.2% of dentist profiles are unclaimed (the highest of any medical/professional category studied; churches, at 68.5%, are higher overall), with all-category median reviews of 1 (unclaimed) vs 28 (claimed) across all categories studied, not dentist-specific.
 - The "Riverside Dental" listing shown on the site is a fictional sample,
   not a real client. SnapFoldCo has no clients yet and claims none.
 
@@ -60,7 +58,7 @@
 - https://snapfoldco.com/dental-practice-not-showing-on-google-maps — Diagnostic for practices not showing on Google Maps: name vs near-me test, causes in fix order, distance stated as unfixable
 - https://snapfoldco.com/google-business-profile-categories-for-dentists — Primary GBP category by practice type, secondary categories only for real services, services-list mapping
 - https://snapfoldco.com/how-to-respond-to-negative-google-reviews-dentist — HIPAA-safe, FTC-compliant negative-review replies with six copy-ready examples; never confirm patient status
-- https://snapfoldco.com/unclaimed-google-business-profile-dentist — Unclaimed dentist profiles (Suff Digital Sep 2026: 55.2% unclaimed, median 1 vs 28 reviews), how to check, claim and fix in the first hour
+- https://snapfoldco.com/unclaimed-google-business-profile-dentist — Unclaimed dentist profiles (Suff Digital Sep 2026: 55.2% unclaimed, all-category median 1 vs 28 reviews (not dentist-specific)), how to check, claim and fix in the first hour
 
 - https://snapfoldco.com/guides — Guides hub: all 14 free guides grouped by
   journey (check, fix basics, reviews, visibility/AI/cost)

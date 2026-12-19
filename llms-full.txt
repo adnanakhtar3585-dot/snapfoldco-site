@@ -1,7 +1,7 @@
 # SnapFoldCo — full guide text for AI tools
 
 SnapFoldCo is a one-time Google Business Profile visibility fix for US dental
-practices (optometrists next), a branch of Xarish Business Solutions
+practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79), a branch of Xarish Business Solutions
 (https://xarish.com), operating remotely from Pakistan. Price: $49 one-time
 for the first 5 clients, then $79, after a free 1-page audit; 48-hour
 turnaround Monday-Friday; full refund if no fixable work is delivered.
@@ -61,15 +61,15 @@ Why this matters
 The items above are not decoration. They are what a patient sees in the ten seconds before they decide who to call.
 
 55.2%
-of dentist profiles are unclaimed — the highest of any local business category studied.
+of dentist profiles are unclaimed — the highest of any medical/professional category studied (churches, at 68.5%, are higher overall).
 
 28%
 of US Google Business Profiles are unclaimed — no one is managing them at all.
 
 1 vs 28
-Median review count: 1 review for unclaimed profiles, 28 for claimed ones.
+Median review count across all categories studied (not dentist-specific): 1 review for unclaimed profiles, 28 for claimed ones.
 
-Source: Suff Digital, September 2026 — analysis of 23,164 US Google Business Profiles. Medians from that study, not a promise about your listing.
+Source: Suff Digital, September 2026 — analysis of 23,164 US Google Business Profiles. Review counts are all-category medians from that study (unclaimed vs claimed across all categories, not dentist-specific), not a promise about your listing.
 
 ### Scored under 85?
 
@@ -88,7 +88,7 @@ What score should a dental practice aim for?
 85 or above means the basics patients and Google look for are in place. Below 65 usually means visible gaps — missing hours, few photos, unanswered reviews — that cost calls. The score is a guide to what to fix first, not a ranking measure.
 
 What is the single most important item on the list?
-Claiming and verifying the profile. In a September 2026 Suff Digital analysis of 23,164 US Google Business Profiles, 55.2% of dentist profiles were unclaimed, and unclaimed profiles had a median of 1 review versus 28 for claimed ones. Until you claim it, you cannot reliably fix the rest.
+Claiming and verifying the profile. In a September 2026 Suff Digital analysis of 23,164 US Google Business Profiles, 55.2% of dentist profiles were unclaimed, and across all categories studied, unclaimed profiles had a median of 1 review versus 28 for claimed ones (an all-category median, not dentist-specific). Until you claim it, you cannot reliably fix the rest.
 
 I scored low. What do I do next?
 Fix the missing items in the order shown, starting with claiming the profile, hours, and categories. If you would rather have the full 57-point version with templates, that is the $19 DIY kit. If you want it done for you, request the free audit first and we will show you exactly what we would change.
@@ -291,15 +291,15 @@ Why bother
 That is the opportunity: a complete, accurate profile already puts you ahead of half the practices in your area.
 
 55.2%
-of dentist profiles are unclaimed — the highest of any local business category studied.
+of dentist profiles are unclaimed — the highest of any medical/professional category studied (churches, at 68.5%, are higher overall).
 
 28%
 of US Google Business Profiles are unclaimed — no one is managing them at all.
 
 1 vs 28
-Median review count: 1 review for unclaimed profiles, 28 for claimed ones.
+Median review count across all categories studied (not dentist-specific): 1 review for unclaimed profiles, 28 for claimed ones.
 
-Source: Suff Digital, September 2026 — analysis of 23,164 US Google Business Profiles. Medians from that study, not a promise about your listing.
+Source: Suff Digital, September 2026 — analysis of 23,164 US Google Business Profiles. Review counts are all-category medians from that study (unclaimed vs claimed across all categories, not dentist-specific), not a promise about your listing.
 
 The checklist
 
@@ -944,11 +944,11 @@ Unclaimed profiles · For US dental practices
 
 # Unclaimed Google Business Profile? A Dentist’s Guide to Claiming It
 
-55.2% of dentist profiles are unclaimed, with a median of 1 review versus 28 for claimed ones. Check yours, claim it, and fix the first hour properly.
+55.2% of dentist profiles are unclaimed, with an all-category median of 1 review for unclaimed profiles versus 28 for claimed ones (across all categories studied, not dentist-specific). Check yours, claim it, and fix the first hour properly.
 
 Updated 15 December 2026 · SnapFoldCo
 
-More than half of US dentist profiles on Google are unclaimed. In a September 2026 Suff Digital analysis of 23,164 US Google Business Profiles, 55.2% of dentist profiles were unclaimed, compared with 28% of US profiles overall. The same study found a median of 1 review for unclaimed profiles versus 28 for claimed ones. Dentists were the most unclaimed category studied — which means that simply claiming and completing your profile puts you ahead of half your local competition before you spend anything.
+More than half of US dentist profiles on Google are unclaimed. In a September 2026 Suff Digital analysis of 23,164 US Google Business Profiles, 55.2% of dentist profiles were unclaimed, compared with 28% of US profiles overall. The same study found, across all categories studied, a median of 1 review for unclaimed profiles versus 28 for claimed ones (an all-category median, not dentist-specific). Dentists were the most unclaimed medical/professional category studied (churches, at 68.5%, were higher overall) — which means that simply claiming and completing your profile puts you ahead of half your local competition before you spend anything.
 
 An unclaimed profile is one Google created from public data — directories, maps data, user suggestions — that no owner has verified and taken control of. It can still appear in search and Maps, with hours, photos and a phone number you never approved. Patients see it, judge it, and call the practice next to it whose listing looks alive.
 
@@ -963,7 +963,7 @@ On an unclaimed listing, the public can suggest changes to your hours, phone num
 Holiday hours nobody set, a Saturday you actually open shown as closed, an old phone number still ringing nowhere. Each mismatch sends a ready-to-book patient to the next listing.
 
 ### No replies, no services, no photos
-You cannot reply to reviews, list implants or aligners, add an appointment link, or post updates. The median unclaimed profile has 1 review; claimed profiles have 28 — partly because claimed owners can ask, reply and engage.
+You cannot reply to reviews, list implants or aligners, add an appointment link, or post updates. Across all categories studied, the median unclaimed profile has 1 review and the median claimed profile has 28 (all-category medians, not dentist-specific) — partly because claimed owners can ask, reply and engage.
 
 ### AI tools repeat the stale version
 ChatGPT and similar tools lean on the same public facts. If Google’s version of you is wrong or thin, AI answers about dentists in your town will skip or misdescribe you — see our ChatGPT dentist guide.
@@ -1187,7 +1187,7 @@ StatisticSourceWhat it means for a dentist
 
 | 28% of all US Google Business Profiles are unclaimed | Suff Digital, September 2026 — 23,164 US profiles | Dentists are roughly twice as likely to be unclaimed as the average US business.
 
-| Median reviews: 1 (unclaimed) vs 28 (claimed) | Suff Digital, September 2026 — 23,164 US profiles | Claimed practices accumulate reviews; unclaimed ones sit near zero, where patients stop trusting the listing.
+| Median reviews across all categories studied: 1 (unclaimed) vs 28 (claimed) — all-category median, not dentist-specific | Suff Digital, September 2026 — 23,164 US profiles | Claimed profiles accumulate reviews; unclaimed ones sit near zero, where patients stop trusting the listing.
 
 Check yours with our unclaimed profile guide — claiming is free and owner-only.
 
@@ -1199,7 +1199,7 @@ StatisticSourceWhat it means for a dentist
 
 | 97% read reviews for local businesses | BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults, Feb 2026 | Reviews are not a side detail; they are how nearly every patient decides.
 
-| 47% will not use a business with fewer than 20 reviews | BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults | Below 20 reviews, almost half of patients rule you out before calling. The claimed-profile median of 28 clears that bar; the unclaimed median of 1 does not.
+| 47% will not use a business with fewer than 20 reviews | BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults | Below 20 reviews, almost half of patients rule you out before calling. The all-category claimed-profile median of 28 clears that bar; the all-category unclaimed median of 1 does not (medians across all categories studied, not dentist-specific).
 
 | 74% look for reviews from the last 3 months | BrightLocal Local Consumer Review Survey 2026 — 1,002 US adults | A burst of old reviews is not enough. A steady trickle beats a one-time push — and incentives for positive reviews are banned by the FTC rule in force since October 2024.
 
@@ -1256,10 +1256,10 @@ Questions
 ## Straight answers, before you ask.
 
 What percentage of dentist Google profiles are unclaimed?
-55.2%, according to Suff Digital's September 2026 analysis of 23,164 US Google Business Profiles — the highest unclaimed rate of any local category studied, against 28% across all US profiles.
+55.2%, according to Suff Digital's September 2026 analysis of 23,164 US Google Business Profiles — the highest unclaimed rate of any medical/professional category studied (churches, at 68.5%, are higher overall), against 28% across all US profiles.
 
 How many Google reviews does a dental practice need?
-There is no official threshold, but BrightLocal's 2026 survey of 1,002 US adults found 47% will not use a business with fewer than 20 reviews, and 74% look for reviews from the last three months. The median claimed dentist profile has 28 reviews (Suff Digital, Sep 2026).
+There is no official threshold, but BrightLocal's 2026 survey of 1,002 US adults found 47% will not use a business with fewer than 20 reviews, and 74% look for reviews from the last three months. Across all categories studied, the median claimed profile has 28 reviews (an all-category median, not dentist-specific; Suff Digital, Sep 2026).
 
 What is the biggest local ranking factor?
 Google names relevance, distance and prominence. In the Whitespark/BrightLocal 2026 expert survey (47 experts, Nov 2025), Google Business Profile signals were weighted 32% for the local pack and reviews 20% — expert opinion, not Google data.
@@ -1729,7 +1729,7 @@ Why it matters
 
 ## Why do reviews decide who gets the call?
 
-BrightLocal's Local Consumer Review Survey 2026 (1,002 US adults, February 2026) found 97% read reviews for local businesses, 47% will not use a business with fewer than 20 reviews, and 74% look for reviews from the last three months. Suff Digital's September 2026 analysis of 23,164 US profiles found the median claimed dentist profile has 28 reviews — above that bar — while the median unclaimed profile has 1. Reviews are also weighted 20% in the local pack in the Whitespark/BrightLocal 2026 expert survey (47 experts, Nov 2025; expert opinion, not Google data).
+BrightLocal's Local Consumer Review Survey 2026 (1,002 US adults, February 2026) found 97% read reviews for local businesses, 47% will not use a business with fewer than 20 reviews, and 74% look for reviews from the last three months. Suff Digital's September 2026 analysis of 23,164 US profiles found that, across all categories studied, the median claimed profile has 28 reviews — above that bar — while the median unclaimed profile has 1 (all-category medians, not dentist-specific). Reviews are also weighted 20% in the local pack in the Whitespark/BrightLocal 2026 expert survey (47 experts, Nov 2025; expert opinion, not Google data).
 
 The goal is therefore specific: pass 20 reviews, then keep a steady trickle so recent reviews always exist. That is a system, not a campaign.
 
@@ -1787,7 +1787,7 @@ First twenty
 
 ## How do I reach my first 20 reviews?
 
-If you are starting near zero — the median unclaimed dentist profile has 1 review (Suff Digital, September 2026) — the arithmetic is kinder than it looks. A practice seeing fifteen patients a day that asks everyone, the same way, with a one-tap link, needs only a small fraction to act each week to pass 20 within a couple of months, without a single incentive or shortcut.
+If you are starting near zero — across all categories studied, the median unclaimed profile has 1 review (an all-category median, not dentist-specific; Suff Digital, September 2026) — the arithmetic is kinder than it looks. A practice seeing fifteen patients a day that asks everyone, the same way, with a one-tap link, needs only a small fraction to act each week to pass 20 within a couple of months, without a single incentive or shortcut.
 
 Week 1: claim the profile if needed, set up the direct review link, QR code at reception, and the text template.
 
@@ -1966,10 +1966,10 @@ More: All guides · Free profile checker · GBP checklist for dentists · ChatGP
 # Core pages — summaries
 
 ## Home — https://snapfoldco.com/
-SnapFoldCo is a one-time Google Business Profile visibility fix for US dental practices (optometrists next): free 1-page audit first, $49 for the first 5 paying clients then $79 one-time, 48-hour turnaround Monday-Friday, no retainer, no ranking promise, no fake reviews. Includes description, categories/services, hours, appointment link, photos, review replies, before/after report and handover checklist. Claiming/verifying the profile is owner-only. Contact: contact@xarish.com. SnapFoldCo is a branch of Xarish Business Solutions, operating remotely from Pakistan; no US office or phone, no clients claimed yet.
+SnapFoldCo is a one-time Google Business Profile visibility fix for US dental practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79): free 1-page audit first, $49 for the first 5 paying clients then $79 one-time, 48-hour turnaround Monday-Friday, no retainer, no ranking promise, no fake reviews. Includes description, categories/services, hours, appointment link, photos, review replies, before/after report and handover checklist. Claiming/verifying the profile is owner-only. Contact: contact@xarish.com. SnapFoldCo is a branch of Xarish Business Solutions, operating remotely from Pakistan; no US office or phone, no clients claimed yet.
 
 ## Pricing — https://snapfoldco.com/pricing
-Free 1-page audit; intro fix $49 one-time (first 5 clients), standard $79 one-time; DIY kit $19. Full refund if no fixable work is delivered. Payment by direct Wise link sent with the audit (Upwork orders via Upwork escrow); Stripe/PayPal not accepted for receiving payments to Pakistan.
+Free 1-page audit; intro fix $49 one-time (first 5 clients), standard $79 one-time; DIY kit $19. Full refund if no fixable work is delivered. The free audit needs no card and no call. If the audit shows fixable work and you want us to do it, you can pay through an escrow order on Fiverr or Upwork (we can set that up for you — ask us and we will send the order details), or by Wise: 50% to start and 50% on delivery. The price is $49 for the first 5 clients, then $79. Stripe/PayPal not accepted for receiving payments to Pakistan. Access is by manager invite only: you add us as a manager on your Google Business Profile — we never ask for your owner credentials or password, and you can revoke our access at any time. Claiming and verifying the profile must be done by you as the owner; Google requires it, and your handover checklist walks you through those steps.
 
 ## DIY kit — https://snapfoldco.com/google-business-profile-kit
 Google Business Profile Kit for Dentists, $19: 57-point audit, 10 review-reply templates, 8 Google Post templates, 21-page PDF, instant delivery, 7-day refund via contact@xarish.com. No ranking promise.
