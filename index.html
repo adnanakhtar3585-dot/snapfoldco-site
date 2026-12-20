@@ -851,7 +851,7 @@
         <h2>See what's wrong with your listing.</h2>
         <p class="lede">No payment, no call required. We audit your live listing and email the report within 1 business day (Mon–Fri).</p>
         <ol class="form-steps">
-          <li><b>Request it</b><span>Business name + Google Maps link — 30 seconds.</span></li>
+          <li><b>Request it</b><span>Business name + Maps link (or city) — 30 seconds.</span></li>
           <li><b>Get the audit</b><span>A 1-page report on your live listing, within 1 business day.</span></li>
           <li><b>Decide</b><span>Fix it yourself from the audit, or order the $49 fix — your call.</span></li>
         </ol>
@@ -862,9 +862,11 @@
           <label for="f-business">Business name *</label>
           <input id="f-business" name="business" type="text" autocomplete="organization" placeholder="e.g. Riverside Dental" required>
 
-          <label for="f-maps">Google Maps link *</label>
-          <input id="f-maps" name="maps" type="url" inputmode="url" placeholder="Paste your Google Maps / Business Profile link" required>
-          <p class="hint">Find it on Google Maps → your listing → Share → Copy link.</p>
+          <label for="f-maps">Google Maps link</label>
+          <input id="f-maps" name="maps" type="url" inputmode="url" placeholder="Paste your Google Maps / Business Profile link">
+          <p class="hint">Find it on Google Maps → your listing → Share → Copy link. No link handy? Add your city below instead — we will find the listing.</p>
+          <label for="f-city">City &amp; state (if no Maps link)</label>
+          <input id="f-city" name="city" type="text" autocomplete="address-level2" placeholder="e.g. Omaha, NE">
 
           <label for="f-email">Your email *</label>
           <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@yourpractice.com" required>
@@ -902,13 +904,13 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <h4>SnapFoldCo</h4>
+        <h2 class="foot-h">SnapFoldCo</h2>
         <p style="font-size:.95rem">One-time Google Business Profile fixes for US dentists and optometrists. 48 hours. One flat price. No retainer.</p>
         <p style="font-size:.95rem;margin-top:10px">Email: <a href="mailto:contact@xarish.com">contact@xarish.com</a></p>
         <p style="font-size:.95rem;margin-top:10px">A branch of Xarish Business Solutions — <a href="https://xarish.com">xarish.com</a>. We operate remotely from Pakistan and serve practices across the United States.</p>
       </div>
       <div>
-        <h4>Pages</h4>
+        <h2 class="foot-h">Pages</h2>
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/guides">All guides</a></li>
@@ -932,7 +934,7 @@
         </ul>
       </div>
       <div>
-        <h4>Legal</h4>
+        <h2 class="foot-h">Legal</h2>
         <ul>
           <li><a href="/privacy">Privacy policy</a></li>
           <li><a href="/terms">Terms of service</a></li>

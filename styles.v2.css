@@ -620,3 +620,9 @@ html { scroll-padding-top: 96px; }
 .step p:first-of-type { font-size: 1.02rem; color: var(--ink); font-weight: 600; }
 
 /* Sample audit preview on the homepage reuses .audit-table / .table-scroll. */
+
+.foot-h{font-size:1rem;margin:0 0 12px}
+.btn-sm{min-height:44px}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(14,124,91,.45);outline-offset:2px}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

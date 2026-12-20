@@ -123,6 +123,7 @@
   var fields = {
     business: document.getElementById("f-business"),
     maps: document.getElementById("f-maps"),
+    city: document.getElementById("f-city"),
     email: document.getElementById("f-email"),
     issue: document.getElementById("f-issue")
   };
@@ -147,14 +148,15 @@
     e.preventDefault();
     var business = fields.business.value.trim();
     var maps = fields.maps.value.trim();
+    var city = fields.city ? fields.city.value.trim() : "";
     var email = fields.email.value.trim();
     var issue = fields.issue.value.trim();
 
     var problems = [];
     if (!business) problems.push("Please enter your business name.");
-    if (!maps) {
-      problems.push("Please paste your Google Maps link.");
-    } else if (!validMaps(maps)) {
+    if (!maps && !city) {
+      problems.push("Please paste your Google Maps link, or add your city and state so we can find the listing.");
+    } else if (maps && !validMaps(maps)) {
       problems.push("That doesn't look like a Google Maps link — paste the link from your Google Business Profile / Maps listing.");
     }
     if (!email) {
@@ -177,7 +179,7 @@
 
     // Fill in the confirmation summary.
     summary.business.textContent = business;
-    summary.maps.textContent = maps;
+    summary.maps.textContent = maps || (business + ", " + city);
     summary.email.textContent = email;
     summary.issue.textContent = issue || "—";
 
@@ -216,7 +218,7 @@
       method: "POST",
       mode: "no-cors",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify({ business: business, maps: maps, email: email, issue: issue, website: "" })
+      body: JSON.stringify({ business: business, maps: maps || (business + ", " + city), email: email, issue: issue, website: "" })
     }).then(function () {
       // GA4 lead event. Guarded: fires only if gtag loaded. Records a
       // RESOLVED form request, NOT independently confirmed delivery —

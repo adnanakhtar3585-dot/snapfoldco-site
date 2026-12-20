@@ -258,7 +258,7 @@ AI tools repeat stale facts from unclaimed listings. Claim yours.
 Structured facts AI tools lean on start with category and services.
 
 ### How to respond to negative Google reviews
-Reviews get summarised by AI too — reply calmly, every time.
+Reviews get summarized by AI too — reply calmly, every time.
 
 ### Dental practice not showing on Google Maps?
 Invisible on Maps usually means invisible to AI as well.
@@ -351,7 +351,7 @@ CheckWhat "good" looks like
 
 CheckWhat "good" looks like
 
-| 10+ real photos | Exterior (so patients recognise it), reception, treatment rooms, team at work.
+| 10+ real photos | Exterior (so patients recognize it), reception, treatment rooms, team at work.
 
 | Logo and cover photo set | Clear logo; cover photo is your practice, not a stock smile.
 
@@ -508,14 +508,14 @@ OptionTypical costWhat you getWhat you do not getWho it suits
 
 | Do it yourself | $0, or $19 for our DIY kit | Full control; you learn your own listing | Your time — usually 2–4 hours done properly | Owners who like doing it and have a quiet afternoon
 
-| One-time fix | $49 first 5 / $79 at SnapFoldCo; $350–$650 setup elsewhere | Categories, services, hours, description, photos organised, review replies, before/after report | Ongoing posts, review monitoring, website SEO | Practices whose listing is neglected but whose marketing is otherwise fine
+| One-time fix | $49 first 5 / $79 at SnapFoldCo; $350–$650 setup elsewhere | Categories, services, hours, description, photos organized, review replies, before/after report | Ongoing posts, review monitoring, website SEO | Practices whose listing is neglected but whose marketing is otherwise fine
 
 | Freelancer | Varies widely; often the $350–$650 setup band | A named person, flexible scope | Consistency and accountability vary; check what is included in writing | Practices that want a local person and can vet them
 
 | Agency retainer | From about $800/month for dental local SEO | Profile plus website SEO, content, reporting, sometimes ads | A quick exit — contracts and minimum terms are common | Practices actively buying growth, not just fixing a listing
 
 ### What a fair one-time price includes
-Claimed-status check, correct primary and secondary categories, every real service listed with a plain-English description, regular and holiday hours, appointment link, attributes, a written business description, photos organised and captioned, replies to existing reviews, and a report showing before and after. If a quote does not name these items, ask what exactly the money buys.
+Claimed-status check, correct primary and secondary categories, every real service listed with a plain-English description, regular and holiday hours, appointment link, attributes, a written business description, photos organized and captioned, replies to existing reviews, and a report showing before and after. If a quote does not name these items, ask what exactly the money buys.
 
 ### What no price can buy
 Nobody — at $79 or $2,500 a month — can guarantee you rank first on Google Maps, and anyone who promises that is selling you a story. Ranking depends on distance, competition, reviews and time. Claiming and verifying the profile is also owner-only: Google requires the business owner to do it, so a provider who says they will claim it for you is cutting a corner that can cost you control of your own listing.
@@ -600,7 +600,7 @@ How Google decides
 ## Relevance, distance, prominence — in plain English.
 
 ### Relevance
-Does your profile match what was searched? Your primary category, services and description tell Google what you are. A general practice categorised as something else is invisible for “dentist” searches no matter how good it is.
+Does your profile match what was searched? Your primary category, services and description tell Google what you are. A general practice categorized as something else is invisible for “dentist” searches no matter how good it is.
 
 ### Distance
 How far is the searcher from your door? This is the one factor you cannot optimize. A practice across town will rarely outrank nearer, equally good practices for “near me” searches — and nobody honest will promise otherwise.
@@ -828,7 +828,7 @@ Reply to every negative review, briefly and calmly — and never confirm the rev
 
 The safe pattern is: thank them for the feedback, express regret that their experience fell short, state your standard in general terms, and invite them to contact the practice directly so it can be looked into. You are writing for the next hundred patients reading the exchange, not arguing with this one. Two to four sentences is enough; long defensive replies read as guilt.
 
-Two hard rules sit behind all of this. Never buy, write or incentivise reviews, and never gate them by steering only happy patients to Google — the FTC’s rule on fake and misleading reviews bans incentivised and insider reviews, and Google’s policy bans gating. And never offer anything of value in exchange for changing or removing a review.
+Two hard rules sit behind all of this. Never buy, write or incentivize reviews, and never gate them by steering only happy patients to Google — the FTC’s rule on fake and misleading reviews bans incentivized and insider reviews, and Google’s policy bans gating. And never offer anything of value in exchange for changing or removing a review.
 
 The structure
 
@@ -885,7 +885,7 @@ Reply within a few days, every time, including the five-star reviews — a named
 
 If you want more words ready to go, the $19 DIY kit includes 10 review-reply templates covering the situations above and more, alongside the 57-point profile audit. Or have existing reviews replied to as part of the one-time fix — $49 for the first five clients, then $79 — starting with the free audit. Details on pricing and in the FAQ.
 
-Finally, reviews now travel further than Google. AI tools summarise them when patients ask for a dentist, as our ChatGPT dentist guide shows. A pattern of calm, professional replies is part of how your practice reads everywhere — and a pattern of silence or defensiveness reads just as clearly. If low review volume is the deeper problem, see why practices do not show on Google Maps and how to claim an unclaimed profile so you can reply at all.
+Finally, reviews now travel further than Google. AI tools summarize them when patients ask for a dentist, as our ChatGPT dentist guide shows. A pattern of calm, professional replies is part of how your practice reads everywhere — and a pattern of silence or defensiveness reads just as clearly. If low review volume is the deeper problem, see why practices do not show on Google Maps and how to claim an unclaimed profile so you can reply at all.
 
 ### Unanswered reviews on your listing right now?
 

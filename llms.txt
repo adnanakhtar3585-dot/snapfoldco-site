@@ -20,7 +20,7 @@
 - Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists and optometrists. No US office or phone number.
 - Guides hub: https://snapfoldco.com/guides — all free guides grouped by journey (check, fix basics, reviews, visibility/AI/cost). RSS: https://snapfoldco.com/feed.xml. Full text for AI tools: https://snapfoldco.com/llms-full.txt
 - What the fix includes: business description, categories and services,
-  hours and holiday hours, appointment link, photo organisation and captions,
+  hours and holiday hours, appointment link, photo organization and captions,
   answers to common patient questions written into the description, services, website FAQ and Google Posts (we do not post or seed questions and answers on your Google Business Profile), replies to existing reviews, before/after report, 5-minute
   walkthrough, handover checklist for owner-only steps.
 - What it does NOT include: claiming or verifying the profile (Google
