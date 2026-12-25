@@ -45,7 +45,7 @@
 .bvc-grid input:focus{outline:none;border-color:#0E7C5B;box-shadow:0 0 0 3px rgba(14,124,91,.18)}
 .bvc-facts{display:grid;gap:8px;margin:14px 0;padding:0;list-style:none;line-height:1.5}
 .bvc-facts li{display:flex;gap:10px;align-items:flex-start}
-.bvc-ok{color:#0E7C5B;font-weight:800}.bvc-bad{color:#B3261E;font-weight:800}
+.bvc-ok{color:#0E7C5B;font-weight:800}.bvc-bad{color:#B3261E;font-weight:800}.bvc-unk{color:#9A6B00;font-weight:800}
 .chk-list{display:grid;gap:10px}
 .chk-row{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid #D8E2EC;border-radius:10px;cursor:pointer;font-size:1rem;line-height:1.45}
 .chk-row input{width:20px;height:20px;margin-top:2px;flex:0 0 auto;accent-color:#0E7C5B}
@@ -341,6 +341,21 @@
 <script>
 /* BVC-LOGIC-START */
 function bvcNorm(s){return (s||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
+function bvcNormalizeWebsite(url){
+  if(!url) return '';
+  var u = String(url).trim();
+  if(!/^https?:\/\//i.test(u)) u = 'https://' + u;
+  try { return new URL(u).origin; } catch(e){ return u.replace(/\/+$/,''); }
+}
+function bvcCleanAddress(place){
+  if(!place) return '';
+  var a = place.address || {};
+  var street = [a.house_number, a.road].filter(Boolean).join(' ');
+  var city = a.city || a.town || a.village || a.municipality || a.county || '';
+  var parts = [street, city, a.state, a.postcode, a.country].filter(Boolean);
+  if(parts.length >= 2) return parts.join(', ');
+  return (place.display_name || '').split(',').slice(0,4).join(',').trim();
+}
 function bvcPickBest(results, businessName){
   if(!results || !results.length) return null;
   var target = bvcNorm(businessName), best = null, bestScore = -1;
@@ -363,7 +378,7 @@ function bvcEvaluate(place){
   var out = { found: !!place, score: 0, max: 30, facts: [], missing: [], website: '', phone: '', hours: '' };
   if(!place){
     out.missing.push({label:'Not found in map data', weight:8, fix:'Your business is missing from, or named differently in, open map data that feeds many apps and directories. Add or correct it on OpenStreetMap (free), and make sure the name matches your Google profile exactly.'});
-    out.facts.push({ok:false, text:'No map-data listing under this name in this city.'});
+    out.facts.push({ok:false, key:'found', text:'No map-data listing under this name in this city.'});
     return out;
   }
   out.score += 8;
@@ -371,59 +386,92 @@ function bvcEvaluate(place){
   var road = addr.road || '', city = addr.city || addr.town || addr.village || '';
   var complete = !!(road && city && addr.country);
   if(complete) out.score += 6; else if(city && addr.country) out.score += 3;
-  out.facts.push({ok: complete, text: 'Address: ' + (place.display_name || 'listed') + (complete ? '' : ' — incomplete (missing street detail customers use for directions)')});
+  out.facts.push({ok: complete, key:'address', text: 'Address: ' + bvcCleanAddress(place) + (complete ? '' : ' — incomplete (missing street detail customers use for directions)')});
   if(!complete) out.missing.push({label:'Incomplete address in map data', weight:6, fix:'Add the full street address and postcode so directions and directory copies are correct everywhere.'});
   out.phone = tags.phone || tags['contact:phone'] || '';
   if(out.phone) out.score += 6;
-  out.facts.push({ok: !!out.phone, text: out.phone ? ('Phone: ' + out.phone) : 'No phone number in map data — customers who find you here cannot call you.'});
+  out.facts.push({ok: !!out.phone, key:'phone', text: out.phone ? ('Phone: ' + out.phone) : 'No phone number in map data — customers who find you here cannot call you.'});
   if(!out.phone) out.missing.push({label:'No phone in map data', weight:6, fix:'Add the same phone number you use on Google and your website — mismatches confuse customers and directories.'});
-  out.website = tags.website || tags['contact:website'] || tags.url || '';
+  out.website = bvcNormalizeWebsite(tags.website || tags['contact:website'] || tags.url || '');
   if(out.website) out.score += 5;
-  out.facts.push({ok: !!out.website, text: out.website ? ('Website: ' + out.website) : 'No website in map data — no path from this listing to booking.'});
-  if(!out.website) out.missing.push({label:'No website in map data', weight:5, fix:'Add your website or booking page link so a found listing can turn into an appointment.'});
+  out.facts.push({ok: !!out.website, key:'website', text: out.website ? ('Website: ' + out.website) : 'No website in map data — checking the web for one below.'});
+  if(!out.website) out.missing.push({label:'No website in map data', weight:5, fix:'Add your website or booking page link to the map listing so a found listing can turn into an appointment.'});
   out.hours = tags.opening_hours || '';
   if(out.hours) out.score += 5;
-  out.facts.push({ok: !!out.hours, text: out.hours ? ('Opening hours: ' + out.hours) : 'No opening hours in map data — customers cannot tell if you are open.'});
+  out.facts.push({ok: !!out.hours, key:'hours', text: out.hours ? ('Opening hours: ' + out.hours) : 'No opening hours in map data — customers cannot tell if you are open.'});
   if(!out.hours) out.missing.push({label:'No opening hours in map data', weight:5, fix:'Add accurate opening hours, including closed days, and keep them in sync with Google.'});
   return out;
 }
+function bvcReconcileWebsite(mapEval, siteUrl, source){
+  /* If the web search found a website the map listing lacks, update the
+     listing section so the page never contradicts itself. */
+  var site = bvcNormalizeWebsite(siteUrl);
+  if(!mapEval || !site) return mapEval;
+  if(!mapEval.website){
+    mapEval.website = site;
+    if(mapEval.found) mapEval.score += 5;
+    mapEval.missing = mapEval.missing.filter(function(m){ return m.label !== 'No website in map data'; });
+    mapEval.missing.push({label:'Website missing from map listing', weight:3, fix:'Your website exists (' + site + ') but is not on your map listing. Add it there so apps and directories link to you too.'});
+    var replaced = false;
+    mapEval.facts = mapEval.facts.map(function(f){
+      if(f.key === 'website'){ replaced = true; return {ok:true, key:'website', text:'Website: ' + site + ' (found via ' + (source || 'web search') + ' — not yet on the map listing)'}; }
+      return f;
+    });
+    if(!replaced) mapEval.facts.push({ok:true, key:'website', text:'Website: ' + site + ' (found via ' + (source || 'web search') + ')'});
+  }
+  return mapEval;
+}
 function bvcEvaluateWebsite(siteUrl, meta){
-  /* Website part: 25 points. meta = Microlink data or null if fetch failed. */
-  var out = { score: 0, max: 25, facts: [], missing: [], audited: !!meta };
-  if(!siteUrl){
-    out.facts.push({ok:false, text:'No website found for this business in map data or web results — customers cannot book, browse services, or verify you.'});
+  /* Website part: 25 points, every check itemized with its points.
+     status: ok = verified pass, bad = verified fail, unknown = could not verify. */
+  var site = bvcNormalizeWebsite(siteUrl);
+  var out = { score: 0, max: 25, facts: [], checks: [], missing: [], audited: !!meta, partial: false };
+  function check(label, status, points, max, text){
+    out.checks.push({label:label, status:status, points:points, max:max});
+    out.score += points;
+    out.facts.push({ok: status === 'ok', status: status, text: text + ' (' + points + '/' + max + ' pts)'});
+  }
+  if(!site){
+    check('Website found online', 'bad', 0, 7, 'No website found for this business in map data or web results — customers cannot book, browse services, or verify you.');
+    check('Secure connection (HTTPS)', 'bad', 0, 4, 'HTTPS: no website to secure.');
+    check('Page title', 'bad', 0, 5, 'Page title: none — there is no website.');
+    check('Meta description', 'bad', 0, 5, 'Meta description: none — there is no website.');
+    check('Logo / favicon', 'bad', 0, 4, 'Logo/favicon: none — there is no website.');
     out.missing.push({label:'No website found online', weight:10, fix:'Even a simple one-page site with services, hours, phone and a booking link turns searches into calls. Link it from your Google profile and map listing.'});
     return out;
   }
-  var isHttps = /^https:\/\//i.test(siteUrl);
+  var isHttps = /^https:\/\//i.test(site);
   if(!meta){
-    out.score += 7;
-    out.facts.push({ok:true, text:'Website found: ' + siteUrl + ' (live audit could not load it — it may block automated checks or be down; open it yourself to verify).'});
-    if(isHttps) out.score += 4;
-    else { out.facts.push({ok:false, text:'Website is not on HTTPS — browsers warn visitors it is not secure.'});
+    out.partial = true;
+    check('Website found online', 'unknown', 3, 7, 'Website found: ' + site + ' — but the live audit could not load it (it may block automated checks or be down), so existence is unverified. Open it yourself to confirm. Partial points only.');
+    if(isHttps) check('Secure connection (HTTPS)', 'ok', 4, 4, 'Address uses HTTPS (from the URL itself; live load unverified).');
+    else { check('Secure connection (HTTPS)', 'bad', 0, 4, 'Website is not on HTTPS — browsers warn visitors it is not secure.');
       out.missing.push({label:'Website not on HTTPS', weight:4, fix:'Enable the free SSL certificate from your host so the address starts with https://.'}); }
+    check('Page title', 'unknown', 0, 5, 'Page title: could not verify — audit could not load the site.');
+    check('Meta description', 'unknown', 0, 5, 'Meta description: could not verify — audit could not load the site.');
+    check('Logo / favicon', 'unknown', 0, 4, 'Logo/favicon: could not verify — audit could not load the site.');
+    out.missing.push({label:'Website audit unverified', weight:5, fix:'We could not load ' + site + ' automatically. Open it yourself: if it does not load for you either, customers are hitting the same wall — ask your host why.'});
     return out;
   }
-  out.score += 7;
-  out.facts.push({ok:true, text:'Website is live: ' + (meta.url || siteUrl)});
-  if(isHttps || /^https:\/\//i.test(meta.url || '')) { out.score += 4; out.facts.push({ok:true, text:'Secure connection (HTTPS).'}); }
-  else { out.facts.push({ok:false, text:'Website is not on HTTPS — browsers warn visitors it is not secure.'});
+  check('Website found online', 'ok', 7, 7, 'Website is live: ' + bvcNormalizeWebsite(meta.url || site));
+  if(isHttps || /^https:\/\//i.test(meta.url || '')) check('Secure connection (HTTPS)', 'ok', 4, 4, 'Secure connection (HTTPS).');
+  else { check('Secure connection (HTTPS)', 'bad', 0, 4, 'Website is not on HTTPS — browsers warn visitors it is not secure.');
     out.missing.push({label:'Website not on HTTPS', weight:4, fix:'Enable the free SSL certificate from your host so the address starts with https://.'}); }
   var title = (meta.title || '').trim();
-  if(title && title.length >= 15) { out.score += 5; out.facts.push({ok:true, text:'Page title: “' + title + '”'}); }
-  else if(title) { out.score += 2; out.facts.push({ok:false, text:'Page title is very short: “' + title + '” — it should say what you do and where.'});
+  if(title && title.length >= 15) check('Page title', 'ok', 5, 5, 'Page title: “' + title + '”');
+  else if(title) { check('Page title', 'bad', 2, 5, 'Page title is very short: “' + title + '” — it should say what you do and where.');
     out.missing.push({label:'Weak website title', weight:5, fix:'Use a title like “Dentist in Austin — Riverside Family Dental” so searchers and Google know the service and city.'}); }
-  else { out.facts.push({ok:false, text:'No page title found — Google has to guess what this page is.'});
+  else { check('Page title', 'bad', 0, 5, 'No page title found — Google has to guess what this page is.');
     out.missing.push({label:'No website title', weight:5, fix:'Add a descriptive title with your main service and city.'}); }
   var desc = (meta.description || '').trim();
-  if(desc && desc.length >= 50) { out.score += 5; out.facts.push({ok:true, text:'Meta description present (' + desc.length + ' characters) — this is the text searchers read before clicking.'}); }
-  else if(desc) { out.score += 2; out.facts.push({ok:false, text:'Meta description is very short (' + desc.length + ' characters).'});
+  if(desc && desc.length >= 50) check('Meta description', 'ok', 5, 5, 'Meta description present (' + desc.length + ' characters) — this is the text searchers read before clicking.');
+  else if(desc) { check('Meta description', 'bad', 2, 5, 'Meta description is very short (' + desc.length + ' characters).');
     out.missing.push({label:'Weak meta description', weight:5, fix:'Write 140–160 characters: who you help, where, and the next step (call/book).'}); }
-  else { out.facts.push({ok:false, text:'No meta description — Google writes your search snippet for you, usually badly.'});
+  else { check('Meta description', 'bad', 0, 5, 'No meta description — Google writes your search snippet for you, usually badly.');
     out.missing.push({label:'No meta description', weight:5, fix:'Write 140–160 characters: who you help, where, and the next step (call/book).'}); }
   var logo = meta.logo && meta.logo.url;
-  if(logo) { out.score += 4; out.facts.push({ok:true, text:'Logo/favicon detected — your brand shows in tabs, bookmarks and shares.'}); }
-  else { out.facts.push({ok:false, text:'No logo/favicon detected — shares and bookmarks look unfinished.'});
+  if(logo) check('Logo / favicon', 'ok', 4, 4, 'Logo/favicon detected — your brand shows in tabs, bookmarks and shares.');
+  else { check('Logo / favicon', 'bad', 0, 4, 'No logo/favicon detected — shares and bookmarks look unfinished.');
     out.missing.push({label:'No logo/favicon on website', weight:4, fix:'Add a favicon and a clear logo image so links you share look like your business.'}); }
   return out;
 }
@@ -443,8 +491,8 @@ function bvcGrade(score){
   function factLi(f){
     var li = document.createElement('li');
     var mark = document.createElement('span');
-    mark.className = f.ok ? 'bvc-ok' : 'bvc-bad';
-    mark.textContent = f.ok ? '✓' : '✗';
+    mark.className = f.status === 'unknown' ? 'bvc-unk' : (f.ok ? 'bvc-ok' : 'bvc-bad');
+    mark.textContent = f.status === 'unknown' ? '?' : (f.ok ? '✓' : '✗');
     li.appendChild(mark);
     li.appendChild(document.createTextNode(f.text));
     return li;
@@ -456,41 +504,71 @@ function bvcGrade(score){
   }
   /* ---------- Autocomplete (Photon, OpenStreetMap) ---------- */
   var nameInput = el('bvc-name'), drop = el('bvc-suggest'), debounce = null, suggestSeq = 0;
+  var suggestCache = {}, suggestAbort = null, pendingEntity = null;
   function hideDrop(){ drop.hidden = true; drop.innerHTML = ''; }
+  function renderSuggestions(feats, q){
+    var target = bvcNorm(q), seen = {};
+    feats = feats.filter(function(f){
+      if(!f.properties || !f.properties.name) return false;
+      var k = (f.properties.osm_type || '') + (f.properties.osm_id || '') + bvcNorm(f.properties.name) + bvcNorm(f.properties.city || '');
+      if(seen[k]) return false; seen[k] = true; return true;
+    });
+    /* Exact-name match pinned first, then starts-with, then the rest. */
+    feats.sort(function(a, b){
+      function rank(f){ var n = bvcNorm(f.properties.name); return n === target ? 0 : (n.indexOf(target) === 0 ? 1 : 2); }
+      return rank(a) - rank(b);
+    });
+    feats = feats.slice(0, 6);
+    if(!feats.length){ hideDrop(); return; }
+    drop.innerHTML = '';
+    feats.forEach(function(f){
+      var p = f.properties;
+      var city = p.city || p.district || p.county || '';
+      var where = [p.street ? ((p.housenumber ? p.housenumber + ' ' : '') + p.street) : '', city, p.state || '', p.country || ''].filter(Boolean).join(', ');
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'bvc-sug';
+      b.innerHTML = '<strong>' + esc(p.name) + '</strong><small>' + esc(where) + (p.osm_value ? ' · ' + esc(String(p.osm_value).replace(/_/g,' ')) : '') + '</small>';
+      b.addEventListener('click', function(){
+        nameInput.value = p.name;
+        if(city) el('bvc-city').value = city;
+        if(p.country) el('bvc-country').value = p.country;
+        pendingEntity = { name: p.name, city: city, country: p.country || '',
+          osmType: p.osm_type || '', osmId: p.osm_id || '',
+          lat: f.geometry && f.geometry.coordinates ? f.geometry.coordinates[1] : null,
+          lon: f.geometry && f.geometry.coordinates ? f.geometry.coordinates[0] : null };
+        hideDrop();
+        if(form.requestSubmit) form.requestSubmit();
+        else form.dispatchEvent(new Event('submit', {cancelable:true}));
+      });
+      drop.appendChild(b);
+    });
+    drop.hidden = false;
+  }
   nameInput.addEventListener('input', function(){
     var q = nameInput.value.trim();
+    if(pendingEntity && bvcNorm(q) !== bvcNorm(pendingEntity.name)) pendingEntity = null;
     clearTimeout(debounce);
     if(q.length < 3){ hideDrop(); return; }
     debounce = setTimeout(function(){
-      var seq = ++suggestSeq;
       var city = el('bvc-city').value.trim();
       var query = city ? (q + ' ' + city) : q;
-      fetch('https://photon.komoot.io/api/?limit=6&q=' + encodeURIComponent(query), {headers:{'Accept':'application/json'}})
+      var cacheKey = bvcNorm(query);
+      if(suggestCache[cacheKey]){ renderSuggestions(suggestCache[cacheKey], q); return; }
+      var seq = ++suggestSeq;
+      if(suggestAbort) suggestAbort.abort();
+      suggestAbort = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      var timer = suggestAbort ? setTimeout(function(){ suggestAbort.abort(); }, 5000) : null;
+      fetch('https://photon.komoot.io/api/?limit=8&lang=en&q=' + encodeURIComponent(query),
+            {headers:{'Accept':'application/json'}, signal: suggestAbort ? suggestAbort.signal : undefined})
         .then(function(r){ return r.ok ? r.json() : null; })
         .then(function(data){
+          if(timer) clearTimeout(timer);
           if(seq !== suggestSeq || !data || !data.features) return;
-          var feats = data.features.filter(function(f){ return f.properties && f.properties.name; });
-          if(!feats.length){ hideDrop(); return; }
-          drop.innerHTML = '';
-          feats.forEach(function(f){
-            var p = f.properties;
-            var where = [p.street ? ((p.housenumber ? p.housenumber + ' ' : '') + p.street) : '', p.city || p.district || '', p.state || '', p.country || ''].filter(Boolean).join(', ');
-            var b = document.createElement('button');
-            b.type = 'button'; b.className = 'bvc-sug';
-            b.innerHTML = '<strong>' + esc(p.name) + '</strong><small>' + esc(where) + (p.osm_value ? ' · ' + esc(String(p.osm_value).replace(/_/g,' ')) : '') + '</small>';
-            b.addEventListener('click', function(){
-              nameInput.value = p.name;
-              if(p.city || p.district) el('bvc-city').value = p.city || p.district;
-              if(p.country) el('bvc-country').value = p.country;
-              hideDrop();
-              form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit', {cancelable:true}));
-            });
-            drop.appendChild(b);
-          });
-          drop.hidden = false;
+          suggestCache[cacheKey] = data.features;
+          renderSuggestions(data.features, q);
         })
-        .catch(function(){ hideDrop(); });
-    }, 350);
+        .catch(function(){ if(timer) clearTimeout(timer); });
+    }, 250);
   });
   document.addEventListener('click', function(ev){ if(!drop.contains(ev.target) && ev.target !== nameInput) hideDrop(); });
   nameInput.addEventListener('keydown', function(ev){ if(ev.key === 'Escape') hideDrop(); });
@@ -499,7 +577,7 @@ function bvcGrade(score){
     var card = el('bvc-card'), p = state.place, d = state.ddg;
     var logoUrl = (state.webMeta && state.webMeta.logo && state.webMeta.logo.url) || (d && d.image) || '';
     var name = (p && p.name) || (d && d.heading) || state.business;
-    var addr = p ? p.display_name : (state.city + ', ' + state.country);
+    var addr = p ? bvcCleanAddress(p) : (state.city + ', ' + state.country);
     var phone = state.mapEval ? state.mapEval.phone : '';
     var hours = state.mapEval ? state.mapEval.hours : '';
     var html = '<div class="bvc-card-head">';
@@ -508,6 +586,7 @@ function bvcGrade(score){
     html += '<ul class="bvc-facts">';
     if(phone) html += '<li><span class="bvc-ok">✓</span><span>Phone: <a href="tel:' + esc(phone.replace(/[^+0-9]/g,'')) + '">' + esc(phone) + '</a></span></li>';
     if(state.siteUrl) html += '<li><span class="bvc-ok">✓</span><span>Website: <a href="' + esc(state.siteUrl) + '" target="_blank" rel="noopener">' + esc(state.siteUrl.replace(/^https?:\/\//,'')) + '</a></span></li>';
+    else if(state.webEval) html += '<li><span class="bvc-bad">✗</span><span>Website: not found in map data or web results</span></li>';
     if(hours) html += '<li><span class="bvc-ok">✓</span><span>Hours: ' + esc(hours) + '</span></li>';
     if(d && d.abstract) html += '<li><span class="bvc-ok">✓</span><span>' + esc(d.abstract.length > 260 ? d.abstract.slice(0,260) + '…' : d.abstract) + ' <em>(via ' + esc(d.source || 'web') + ')</em></span></li>';
     html += '</ul>';
@@ -565,9 +644,13 @@ function bvcGrade(score){
       .catch(function(){ return null; });
   }
   function runWebsite(){
-    var site = (state.mapEval && state.mapEval.website) || (state.ddg && state.ddg.official) || '';
-    if(site && !/^https?:\/\//i.test(site)) site = 'https://' + site;
+    var fromMap = !!(state.mapEval && state.mapEval.website);
+    var site = bvcNormalizeWebsite((state.mapEval && state.mapEval.website) || (state.ddg && state.ddg.official) || '');
     state.siteUrl = site;
+    if(site && !fromMap && state.mapEval){
+      bvcReconcileWebsite(state.mapEval, site, 'web search');
+      renderFacts('bvc-facts', state.mapEval.facts);
+    }
     step('bvc-step-web', false, site ? 'Auditing your website…' : 'Checking for a website…');
     if(!site){
       state.webEval = bvcEvaluateWebsite('', null); state.webMeta = null;
@@ -583,7 +666,7 @@ function bvcGrade(score){
         state.webMeta = meta;
         state.webEval = bvcEvaluateWebsite(site, meta);
         renderFacts('bvc-web-facts', state.webEval.facts);
-        step('bvc-step-web', true, meta ? 'Website audited automatically' : 'Website found — audit could not load it');
+        step('bvc-step-web', true, meta ? 'Website audited automatically' : 'Website found — audit unverified (partial points)');
         renderCard();
       })
       .catch(function(){
@@ -620,8 +703,13 @@ function bvcGrade(score){
     step('bvc-step-gbp', false, 'Google profile: guided check below');
     var btn = el('bvc-btn'); btn.disabled = true;
     var ddgPromise = fetchDDG(name, city).then(function(d){ state.ddg = d; });
-    /* One Nominatim request per search, per usage policy. Autocomplete uses Photon. */
-    var url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&extratags=1&namedetails=1&limit=5&q=' + q;
+    /* One Nominatim request per search, per usage policy. Autocomplete uses Photon.
+       If a suggestion was picked, fetch that exact entity by OSM id instead of
+       re-searching by name (which can land on a different listing). */
+    var ent = (pendingEntity && bvcNorm(pendingEntity.name) === bvcNorm(name)) ? pendingEntity : null;
+    var url = (ent && ent.osmId && ent.osmType)
+      ? 'https://nominatim.openstreetmap.org/lookup?format=jsonv2&addressdetails=1&extratags=1&namedetails=1&osm_ids=' + encodeURIComponent(ent.osmType + ent.osmId)
+      : 'https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&extratags=1&namedetails=1&limit=5&q=' + q;
     fetch(url, {headers: {'Accept': 'application/json'}})
       .then(function(r){ if(!r.ok) throw new Error('lookup failed'); return r.json(); })
       .then(function(results){
