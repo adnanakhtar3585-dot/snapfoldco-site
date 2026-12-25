@@ -13,6 +13,24 @@ owner-only. Guides hub: https://snapfoldco.com/guides
 
 ---
 
+Source: https://snapfoldco.com/business-visibility-checker
+Free tool · Any local business, any country
+
+# Free Business Visibility Checker — Find Your Business Online
+
+Type your business name, city and country. The tool searches live
+OpenStreetMap map data for your listing and shows what is there and what is
+missing (address, phone, website, opening hours), then gives one-click
+Google Maps and Google search links plus five guided checks (claimed,
+reviews, photos, hours, category) for a combined score out of 100.
+Honest limit: live map-data lookup plus guided Google check — not a Google
+API scan, because Google offers no free live scan of business profiles.
+Free, no email. Done-for-you fix $49 first 5 clients then $79 after a free
+1-page audit; contact@xarish.com; no ranking promise.
+
+---
+
+
 Source: https://snapfoldco.com/free-google-business-profile-checker
 Free tool · For US dental practices
 
