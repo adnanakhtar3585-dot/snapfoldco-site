@@ -256,7 +256,15 @@
           <a class="btn btn-emerald" href="#free-audit">Get Your Free Audit <span class="arrow">→</span></a>
           <a class="btn btn-ghost" href="#how-it-works">See How It Works</a>
         </div>
-        <p class="hero-note">Not sure how your listing looks today? Try the <a href="/free-google-business-profile-checker">free 2-minute profile checker</a> — score out of 100, no email needed.</p>
+        <div class="hero-checker">
+          <h2>Search your own business. <em>What shows up?</em></h2>
+          <p><strong>Free visibility checker, no email.</strong> Live lookup, your score out of 100, and exactly what is missing — about a minute.</p>
+          <form class="hero-checker-form" action="/business-visibility-checker#bvc-form" method="get" onsubmit="if(typeof gtag==='function'){gtag('event','checker_start',{source:'homepage_hero'});}">
+            <label class="sr-only" for="hero-checker-q">Your business name</label>
+            <input id="hero-checker-q" name="q" type="text" placeholder="Type your business name…" autocomplete="organization">
+            <button class="btn btn-emerald" type="submit">What shows up? <span class="arrow">→</span></button>
+          </form>
+        </div>
         <ul class="tick-list">
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0E7C5B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free 1-page audit first — you see exactly what's wrong before you pay anything</li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0E7C5B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>48-hour turnaround, Monday–Friday</li>
@@ -640,6 +648,13 @@
         <p class="lede">Nine doors into the same fix: score your listing, find why patients can't see you, earn more reviews, and check what it should cost — before you spend anything.</p>
       </div>
       <div class="explore-grid mt-lg">
+        <a class="xcard reveal" href="/business-visibility-checker">
+          <span class="xic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <h3>Search your own business. What shows up?</h3>
+          <p>Type your business name, city and country. Live map-data lookup shows what customers find — and what is missing.</p>
+          <span class="xstat">Live lookup · score /100 · 1 minute</span>
+          <span class="xcta">Find my business <span class="arrow">→</span></span>
+        </a>
         <a class="xcard reveal" href="/free-google-business-profile-checker">
           <span class="xic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4 12 14l-3-3"/></svg></span>
           <h3>What's your profile score out of 100?</h3>
@@ -695,13 +710,6 @@
           <p>Every statistic we cite, with source and sample size — so you can see the numbers before you believe them.</p>
           <span class="xstat">Suff Digital, Sep 2026 · 23,164 profiles</span>
           <span class="xcta">See the numbers <span class="arrow">→</span></span>
-        </a>
-        <a class="xcard reveal" style="--d:.12s" href="/business-visibility-checker">
-          <span class="xic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
-          <h3>Search your own business. What shows up?</h3>
-          <p>Type your business name, city and country. Live map-data lookup shows what customers find — and what is missing.</p>
-          <span class="xstat">Live lookup · score /100 · 1 minute</span>
-          <span class="xcta">Find my business <span class="arrow">→</span></span>
         </a>
       </div>
       <p class="center mt-lg reveal"><a class="btn btn-emerald" href="/guides">Browse all guides →</a></p>

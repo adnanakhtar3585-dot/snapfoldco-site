@@ -572,6 +572,27 @@ function bvcGrade(score){
   });
   document.addEventListener('click', function(ev){ if(!drop.contains(ev.target) && ev.target !== nameInput) hideDrop(); });
   nameInput.addEventListener('keydown', function(ev){ if(ev.key === 'Escape') hideDrop(); });
+  /* Homepage hero search lands here with ?q= (25 Dec 2026): prefill the
+     name and open live suggestions so one tap on the right business runs
+     the check. With city+country too, run it straight away. */
+  (function(){
+    var params = new URLSearchParams(location.search);
+    var q = (params.get('q') || params.get('name') || '').trim();
+    var city = (params.get('city') || '').trim();
+    var country = (params.get('country') || '').trim();
+    if(city) el('bvc-city').value = city;
+    if(country) el('bvc-country').value = country;
+    if(!q) return;
+    nameInput.value = q;
+    if(city && country){
+      if(form.requestSubmit) form.requestSubmit();
+      else form.dispatchEvent(new Event('submit', {cancelable:true}));
+    } else {
+      /* No focus/scroll hijack: the homepage form links to #bvc-form, so
+         the browser lands on the form itself; suggestions load ready. */
+      nameInput.dispatchEvent(new Event('input', {bubbles:true}));
+    }
+  })();
   /* ---------- Rendering ---------- */
   function renderCard(){
     var card = el('bvc-card'), p = state.place, d = state.ddg;
