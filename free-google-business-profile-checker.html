@@ -227,6 +227,7 @@
             <h3>What is missing, in fix order</h3>
             <ul id="chk-missing" class="chk-missing"></ul>
           </div>
+          <p class="mt-lg"><button class="btn btn-ghost" type="button" id="chk-copy-btn">Copy my result</button> <button class="btn btn-ghost" type="button" id="chk-print-btn">Print / save as PDF</button></p>
           <p class="mt-lg">Want the full version? The <a href="/google-business-profile-kit">$19 DIY kit</a> is the 57-point audit with review-reply and post templates. Or <a href="/#free-audit">request the free 1-page audit</a> and we will check your actual listing for you.</p>
         </div>
       </div>
@@ -333,9 +334,30 @@
     if (typeof gtag === 'function') {
       gtag('event', 'tool_complete', { tool_name: 'gbp_checker', score: score });
     }
+    window.__chkScore = score;
   });
+  var copyBtn = document.getElementById('chk-copy-btn');
+  if (copyBtn) copyBtn.addEventListener('click', function () {
+    var text = 'My Google Business Profile score: ' + (window.__chkScore || 0) + '/100 — free 2-minute checker for dentists: https://snapfoldco.com/free-google-business-profile-checker';
+    if (navigator.clipboard) navigator.clipboard.writeText(text);
+    copyBtn.textContent = 'Copied';
+  });
+  var printBtn = document.getElementById('chk-print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
 })();
 </script>
+
+  <section class="tight" id="embed">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">For dental blogs &amp; resource pages</span>
+        <h2>Embed this free checker on your site.</h2>
+        <p class="lede">One line of HTML. No signup, no tracking of your readers by us beyond standard page analytics, and the score runs in the visitor's browser.</p>
+      </div>
+      <p><code>&lt;iframe src="https://snapfoldco.com/free-google-business-profile-checker" title="Free Google Business Profile Checker for Dentists" width="100%" height="900" loading="lazy" style="border:0"&gt;&lt;/iframe&gt;</code></p>
+      <p>Prefer a plain link? Link to <a href="/free-google-business-profile-checker">the free Google Business Profile checker for dentists</a> — anchor text that says what it does helps your readers most.</p>
+    </div>
+  </section>
 
   <section class="tight">
     <div class="wrap">
