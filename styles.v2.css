@@ -50,7 +50,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 img, svg { max-width: 100%; display: block; }
-a { color: var(--emerald-dark); text-decoration: none; }
+a { color: var(--emerald-dark); text-decoration: none; overflow-wrap: anywhere; }
 a:hover { text-decoration: underline; }
 ::selection { background: var(--emerald-tint); color: var(--emerald-deep); }
 
@@ -123,6 +123,10 @@ header.site {
 .btn:active { transform: translateY(0); }
 .btn-emerald { background: var(--emerald); color: #fff; box-shadow: 0 6px 18px rgba(14, 124, 91, .35); }
 .btn-emerald:hover { background: var(--emerald-dark); box-shadow: 0 10px 24px rgba(14, 124, 91, .4); }
+/* Header/menu link colours (.nav-links a, .mobile-nav a) outrank
+   .btn-emerald and turned "Free audit" dark-on-green. Keep it white. */
+.nav-links a.btn-emerald, .mobile-nav a.btn-emerald,
+.nav-links a.btn-emerald:hover, .mobile-nav a.btn-emerald:hover { color: #fff; }
 .btn-amber { background: linear-gradient(180deg, #D9B13B, var(--brass)); color: var(--ink); box-shadow: 0 6px 18px rgba(201, 162, 39, .35); }
 .btn-amber:hover { filter: brightness(1.06); }
 .btn-ghost { background: #fff; border-color: var(--ink); color: var(--ink); }
@@ -533,7 +537,7 @@ html { scroll-padding-top: 96px; }
   .listing-name { font-size: 1.05rem; }
   .listing-meta { font-size: .8rem; }
   .compare-layer { padding: 16px; }
-  .eyebrow { font-size: .68rem; padding: 6px 10px; }
+  .eyebrow { font-size: .68rem; padding: 6px 10px; line-height: 1.5; text-align: center; justify-content: center; border-radius: 18px; max-width: 100%; }
   .nav-links .btn-sm { padding: 9px 12px; font-size: .85rem; }
 }
 /* Sample-audit table becomes stacked cards on phones: the AFTER and STATUS
