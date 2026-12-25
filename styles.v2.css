@@ -688,3 +688,13 @@ a:focus-visible,button:focus-visible{outline:3px solid rgba(14,124,91,.45);outli
 .xcard .xcta { font-weight: 800; color: var(--emerald-dark); font-size: .95rem; }
 .xcard .xcta .arrow { display: inline-block; transition: transform .2s ease; }
 .xcard:hover .xcta .arrow { transform: translateX(4px); }
+
+/* Guide tool strip, Dec 25, 2026: one-line free-tool callout at the top of
+   each guide, linking the Business Visibility Checker. Single class only —
+   no modifier restating layout (specificity trap, Dec 25). No .reveal: top
+   of article must show immediately. */
+.tool-strip { background: var(--ink); color: #EAF0F7; border-radius: var(--radius-sm); padding: 14px 18px; margin-top: 18px; font-size: .95rem; line-height: 1.55; }
+.tool-strip strong { color: #fff; }
+.tool-strip a { color: #F2D57E; font-weight: 700; white-space: nowrap; }
+.tool-strip a:hover { color: #fff; }
+@media (max-width: 560px) { .tool-strip { padding: 12px 14px; font-size: .9rem; } }
