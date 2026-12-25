@@ -46,9 +46,10 @@
 - https://snapfoldco.com/google-business-profile-kit — $19 DIY kit: 57-point
   audit, 10 review-reply templates, 8 post templates, 21-page PDF
 - https://snapfoldco.com/business-visibility-checker — Free business
-  visibility checker: type business name, city and country; live
-  OpenStreetMap map-data lookup (found/not-found, address, phone, website,
-  hours) plus guided Google check, combined score /100. Honestly labeled:
+  visibility checker: start typing business name, pick from automatic
+  suggestions; auto-pulls live OpenStreetMap listing (address, phone,
+  website, hours), finds and audits the website (HTTPS, title, meta
+  description, logo), plus guided Google check, combined score /100. Honestly labeled:
   not a Google API scan.
 - https://snapfoldco.com/free-google-business-profile-checker — Free 15-point
   self-check tool: score a dental Google Business Profile out of 100
