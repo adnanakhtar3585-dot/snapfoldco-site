@@ -877,6 +877,39 @@
     </div>
   </section>
 
+  <!-- LEAD FOLLOW-UP DEMO (adapted from Xarish, 31 Dec 2026) -->
+  <section id="lead-followup" class="lf-section">
+    <div class="wrap">
+      <span class="eyebrow gold">The system</span>
+      <h2>Three steps, <em>automatic.</em></h2>
+      <p class="lede">A patient enquiry should never sit unanswered. Try it with your own practice: send a test audit request and see exactly what happens next — instant reply, owner alert, and follow-up until you answer.</p>
+      <div class="lf-grid">
+        <form id="lf-form" class="lf-card" novalidate>
+          <label for="lf-business">Practice name *</label>
+          <input id="lf-business" name="business" type="text" autocomplete="organization" placeholder="e.g. Riverside Dental" required>
+          <label for="lf-email">Your email *</label>
+          <input id="lf-email" name="email" type="email" autocomplete="email" placeholder="you@yourpractice.com" required>
+          <label for="lf-city">City &amp; state</label>
+          <input id="lf-city" name="city" type="text" autocomplete="address-level2" placeholder="e.g. Omaha, NE">
+          <label for="lf-issue">Your message</label>
+          <textarea id="lf-issue" name="issue" rows="3" placeholder="e.g. Patients say they can't find us on Google Maps…"></textarea>
+          <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true">
+            <label for="lf-website">Website</label>
+            <input id="lf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="form-error" id="lf-error" role="alert"></p>
+          <p class="mt"><button class="btn btn-emerald btn-block" type="submit">Send test request</button></p>
+          <p class="small center mt">This sends a real free-audit request for your practice — no payment, no call. Demo of the follow-up system we build at <a href="https://xarish.com">xarish.com</a>.</p>
+        </form>
+        <div class="lf-steps" aria-live="polite">
+          <div class="lf-step"><span class="lf-num">1</span><div><h3>Instant auto-reply</h3><p id="lf-step1">The customer gets a reply in seconds — not silence. Send the test to see yours.</p></div></div>
+          <div class="lf-step"><span class="lf-num">2</span><div><h3>Owner alert</h3><p id="lf-step2">You get the enquiry straight away, with every detail, so nothing is missed.</p></div></div>
+          <div class="lf-step"><span class="lf-num">3</span><div><h3>Follow-up until they answer</h3><p id="lf-step3">Day 1 · Day 3 · Day 7 gentle follow-ups — and it stops the moment they reply.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FINAL CTA -->
   <section class="cta-band">
     <div class="wrap reveal">

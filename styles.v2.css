@@ -698,3 +698,18 @@ a:focus-visible,button:focus-visible{outline:3px solid rgba(14,124,91,.45);outli
 .tool-strip a { color: #F2D57E; font-weight: 700; white-space: nowrap; }
 .tool-strip a:hover { color: #fff; }
 @media (max-width: 560px) { .tool-strip { padding: 12px 14px; font-size: .9rem; } }
+
+/* Lead follow-up demo, 31 Dec 2026. Single-class selectors only
+   (specificity trap, 25 Dec); breakpoints name the same selectors. */
+.lf-section { padding: 72px 0; }
+.lf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; align-items: start; }
+.lf-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; box-shadow: var(--shadow-sm); position: relative; }
+.lf-card label { display: block; font-weight: 700; margin: 14px 0 6px; }
+.lf-card input, .lf-card textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; font: inherit; background: #fff; color: var(--ink); }
+.lf-card input:focus, .lf-card textarea:focus { outline: none; border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(14,124,91,.25); }
+.lf-steps { display: grid; gap: 16px; }
+.lf-step { display: flex; gap: 16px; background: linear-gradient(160deg,#FFFFFF 0%,#FDFCF9 100%); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow-sm); }
+.lf-step h3 { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.2rem; }
+.lf-step p { margin: 0; color: var(--ink-soft); line-height: 1.55; overflow-wrap: break-word; }
+.lf-num { flex: none; width: 42px; height: 42px; border-radius: 50%; background: var(--emerald); color: #fff; display: grid; place-items: center; font-weight: 900; font-family: var(--font-display); }
+@media (max-width: 860px) { .lf-grid { grid-template-columns: 1fr; } .lf-section { padding: 48px 0; } }

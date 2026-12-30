@@ -266,3 +266,48 @@ document.addEventListener("click", function (e) {
     gtag("event", "cta_click", { cta_name: "mailto_contact", page_location: location.href, transport_type: "beacon" });
   }
 });
+
+// Lead follow-up demo (homepage #lf-form, 31 Dec 2026). Real free-audit
+// lead capture via the same Apps Script receiver as #audit-form; previews
+// personalise the three steps. generate_lead fires on valid submit with
+// beacon transport (same fix as free_audit, Dec 2026).
+(function () {
+  var form = document.getElementById("lf-form");
+  if (!form) return;
+  var openedAt = Date.now();
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var business = document.getElementById("lf-business").value.trim();
+    var email = document.getElementById("lf-email").value.trim();
+    var city = document.getElementById("lf-city").value.trim();
+    var issue = document.getElementById("lf-issue").value.trim();
+    var err = document.getElementById("lf-error");
+    var problems = [];
+    if (!business) problems.push("Please enter your practice name.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) problems.push("Please enter a valid email so we can send your audit.");
+    if (problems.length) { err.textContent = problems.join(" "); err.classList.add("show"); return; }
+    err.classList.remove("show");
+    document.getElementById("lf-step1").textContent = "“Thanks for contacting " + business + " — we have your request and will reply within 1 business day.” Sent instantly to " + email + ".";
+    document.getElementById("lf-step2").textContent = "Owner alert: new audit request from " + business + (city ? " (" + city + ")" : "") + " — " + (issue || "no message added") + ".";
+    document.getElementById("lf-step3").textContent = "If there is no reply: Day 1 check-in, Day 3 helpful reminder, Day 7 final note — stopping the moment " + business + " answers.";
+    var honeypot = document.getElementById("lf-website");
+    if ((honeypot && honeypot.value) || Date.now() - openedAt < 2500) return;
+    if (!form.dataset.leadFired && typeof gtag === "function") {
+      form.dataset.leadFired = "1";
+      gtag("event", "generate_lead", { form_name: "lead_followup_demo", page_location: location.href, transport_type: "beacon" });
+    }
+    var btn = form.querySelector("button[type=submit]");
+    btn.disabled = true; btn.textContent = "Sending…";
+    fetch("https://script.google.com/macros/s/AKfycbwzK3MhOwnJstsobV9UCpUJ8-6Xy1YJhVL44j2jR8vL34wvVGePCWlTsDsKdUSbFw-Q/exec", {
+      method: "POST", mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ business: business, maps: city ? business + ", " + city : business, email: email, issue: "[lead-followup demo] " + issue, website: "" })
+    }).then(function () {
+      btn.textContent = "Request received ✓";
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = "Send test request";
+      err.innerHTML = "Something went wrong — please email <a href=\"mailto:contact@xarish.com\">contact@xarish.com</a>.";
+      err.classList.add("show");
+    });
+  });
+})();
