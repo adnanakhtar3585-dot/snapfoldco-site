@@ -209,6 +209,15 @@
     var submitBtn = form.querySelector("button[type=submit]");
     submitBtn.disabled = true;
     submitBtn.textContent = "Sending…";
+    // GA4 lead event fires on VALID submit, before the network request:
+    // previously it waited for the no-cors fetch to resolve, so a slow/
+    // hung request or a tab close lost the lead in GA4 (form_submit=1,
+    // generate_lead=0, Dec 2026). Beacon transport survives navigation.
+    // Sheet + email remain the true delivery record.
+    if (!form.dataset.leadFired && typeof gtag === "function") {
+      form.dataset.leadFired = "1";
+      gtag("event", "generate_lead", { form_name: "free_audit", page_location: location.href, transport_type: "beacon" });
+    }
     // Direct POST to the Apps Script receiver. mode "no-cors" because Apps
     // Script does not send CORS headers: the response is opaque, so a
     // resolved fetch means the request was accepted for delivery.
@@ -220,13 +229,6 @@
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify({ business: business, maps: maps || (business + ", " + city), email: email, issue: issue, website: "" })
     }).then(function () {
-      // GA4 lead event. Guarded: fires only if gtag loaded. Records a
-      // RESOLVED form request, NOT independently confirmed delivery —
-      // the no-cors response is opaque, so Sheet + email remain the
-      // true lead record. Mark generate_lead as a Key event in GA4 Admin.
-      if (typeof gtag === "function") {
-        gtag("event", "generate_lead", { form_name: "free_audit", page_location: location.href });
-      }
       showSuccess();
     }).catch(function () {
       submitBtn.disabled = false;
@@ -255,3 +257,12 @@
     if (e.key === "Escape") setOpen(false);
   });
 })();
+
+// Mailto clicks = lead intent (contact page has no form). Tracked as
+// cta_click, NOT generate_lead, so lead counts stay honest.
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="mailto:contact@xarish.com"]');
+  if (a && typeof gtag === "function") {
+    gtag("event", "cta_click", { cta_name: "mailto_contact", page_location: location.href, transport_type: "beacon" });
+  }
+});
