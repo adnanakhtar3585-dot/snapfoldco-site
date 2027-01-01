@@ -663,7 +663,7 @@ function bvcGrade(score){
     var phone = state.mapEval ? state.mapEval.phone : '';
     var hours = state.mapEval ? state.mapEval.hours : '';
     var html = '<div class="bvc-card-head">';
-    if(logoUrl) html += '<img class="bvc-logo" src="' + esc(logoUrl) + '" alt="" loading="lazy" onerror="this.remove()">';
+    if(logoUrl) html += '<img class="bvc-logo" src="' + esc(logoUrl) + '" alt="Business logo" loading="lazy" onerror="this.remove()">';
     html += '<div><h3 style="margin:0">' + esc(name) + '</h3><p class="bvc-src">' + esc(addr) + '</p></div></div>';
     html += '<ul class="bvc-facts">';
     if(phone) html += '<li><span class="bvc-ok">✓</span><span>Phone: <a href="tel:' + esc(phone.replace(/[^+0-9]/g,'')) + '">' + esc(phone) + '</a></span></li>';
