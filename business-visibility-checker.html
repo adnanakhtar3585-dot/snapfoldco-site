@@ -875,10 +875,13 @@ function bvcGrade(score){
       // no-cors fetch lost leads in GA4 when request hung/tab closed.
       if(!emailForm.dataset.leadFired && typeof gtag === 'function'){ emailForm.dataset.leadFired='1'; gtag('event','generate_lead',{form_name:'checker_fix_list',page_location:location.href,transport_type:'beacon'}); }
       var missingText = (state.missing || []).slice(0, 8).map(function(m, i){ return (i+1) + '. ' + m.label + ' — ' + m.fix; }).join('\n');
-      fetch('https://script.google.com/macros/s/AKfycbwzK3MhOwnJstsobV9UCpUJ8-6Xy1YJhVL44j2jR8vL34wvVGePCWlTsDsKdUSbFw-Q/exec', {
-        method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'},
+      // B6 fix: readable CORS response from xarish.com lead route (proven
+      // Resend delivery). Success shows ONLY when server confirms ok:true;
+      // the old no-cors Apps Script post hid every failure.
+      fetch('https://xarish.com/api/snap-lead', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({business: state.business || '(checker)', maps: (state.business || '') + ', ' + (state.city || ''), email: email, issue: 'CHECKER FIX LIST REQUEST. Score: ' + (state.score || 0) + '/100. Missing in fix order:\n' + missingText, website: ''})
-      }).then(function(){
+      }).then(function(r){ return r.json().then(function(d){ if(!r.ok || !d.ok) throw new Error('send failed'); return d; }); }).then(function(){
         el('bvc-email-box').innerHTML = '<h3 style="margin:0">✓ Fix list requested</h3><p style="margin:8px 0 0">Thanks — we will email your score and priority fixes within 1 business day (Mon–Fri). One email, nothing else.</p>';
       }).catch(function(){
         btn.disabled = false; btn.textContent = 'Email my fix list';
