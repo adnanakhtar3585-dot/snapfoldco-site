@@ -1,7 +1,7 @@
 # SnapFoldCo
 
 > SnapFoldCo is a one-time Google Business Profile (GBP) visibility fix for
-> US dental practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79). One flat price, 48-hour turnaround,
+> US dental practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79). One flat price, 48 hours from manager access,
 > no retainer, no ranking promise, no fake reviews.
 
 ## Facts
@@ -12,8 +12,8 @@
 - Price: $49 one-time for the first 5 paying clients, then $79 one-time.
   A free 1-page audit comes first; payment only after the audit, and only
   if the audit shows fixable work.
-- Turnaround: 48 hours, Monday-Friday (Pakistan time, UTC+5)
-- Payment: The free audit needs no card and no call. If the audit shows fixable work and you want us to do it, you can pay through an escrow order on Fiverr or Upwork (we can set that up for you — ask us and we will send the order details), or by Wise: 50% to start and 50% on delivery. The price is $49 for the first 5 clients, then $79. Stripe and PayPal are not accepted (neither supports receiving payments to Pakistan, where SnapFoldCo operates). No card details are taken on this website.
+- Turnaround: 48 hours from manager access, Monday-Friday (Pakistan time, UTC+5)
+- Payment: The free audit needs no card and no call. If the audit shows fixable work and you want us to do it, you can pay through an escrow order on Fiverr or Upwork (we can set that up for you — ask us and we will send the order details), or by Payoneer bank transfer — 50% to start, 50% on delivery. The price is $49 for the first 5 clients, then $79. Stripe and PayPal are not accepted (neither supports receiving payments to Pakistan, where SnapFoldCo operates). No card details are taken on this website.
 - Access: Access is by manager invite only: you add us as a manager on your Google Business Profile — we never ask for your owner credentials or password, and you can revoke our access at any time. Claiming and verifying the profile must be done by you as the owner; Google requires it, and your handover checklist walks you through those steps.
 - Refund: full refund if no fixable work is delivered.
 - Contact: contact@xarish.com
