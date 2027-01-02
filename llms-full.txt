@@ -1231,6 +1231,7 @@ Google's own explanation is three factors: relevance (how well the profile match
 
 StatisticSourceWhat it means for a dentist
 
+| Dentist + Cosmetic dentist: avg rank 47.6 vs 57.6 with no additional category | Whitespark 1.8M-listing category study, Dec 2026 | Specific additional categories correlate with better map rank; generic labels do not. Correlation, not causation.
 | Local pack: GBP signals 32%, reviews 20%, on-page 15%, links 8% | Whitespark / BrightLocal Local Search Ranking Factors 2026 — 47 experts, Nov 2025 | The profile itself and reviews together outweigh everything else experts can measure. Distance is real but not something you can buy your way around.
 
 | AI search visibility: on-page 24%, reviews 16%, citations 13%, links 13%, GBP 12% | Whitespark / BrightLocal Local Search Ranking Factors 2026 — 47 experts, Nov 2025 | For AI answers, your website content and consistent listings matter more than the profile alone — which is why services pages and accurate details everywhere count.
