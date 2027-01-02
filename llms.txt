@@ -1,14 +1,14 @@
 # SnapFoldCo
 
 > SnapFoldCo is a one-time Google Business Profile (GBP) visibility fix for
-> US dental practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79). One flat price, 48 hours from manager access,
+> US dental practices (dentists only). One flat price, 48 hours from manager access,
 > no retainer, no ranking promise, no fake reviews.
 
 ## Facts
 
 - Website: https://snapfoldco.com/
 - Service: Google Business Profile Visibility Fix
-- Audience: dentists and optometrists in the United States
+- Audience: dentists in the United States
 - Price: $49 one-time for the first 5 paying clients, then $79 one-time.
   A free 1-page audit comes first; payment only after the audit, and only
   if the audit shows fixable work.
@@ -17,7 +17,7 @@
 - Access: Access is by manager invite only: you add us as a manager on your Google Business Profile — we never ask for your owner credentials or password, and you can revoke our access at any time. Claiming and verifying the profile must be done by you as the owner; Google requires it, and your handover checklist walks you through those steps.
 - Refund: full refund if no fixable work is delivered.
 - Contact: contact@xarish.com
-- Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists and optometrists. No US office or phone number.
+- Entity: SnapFoldCo is a branch of Xarish Business Solutions (https://xarish.com), operating remotely from Pakistan, serving US dentists. No US office or phone number.
 - Guides hub: https://snapfoldco.com/guides — all free guides grouped by journey (check, fix basics, reviews, visibility/AI/cost). RSS: https://snapfoldco.com/feed.xml. Full text for AI tools: https://snapfoldco.com/llms-full.txt
 - What the fix includes: business description, categories and services,
   hours and holiday hours, appointment link, photo organization and captions,
@@ -49,9 +49,9 @@
   visibility checker: start typing business name, pick from automatic
   suggestions; auto-pulls live OpenStreetMap listing (address, phone,
   website, hours), finds and audits the website (HTTPS, title, meta
-  description, logo), plus guided Google check, combined score /100. Honestly labeled:
+  description, logo), plus six guided Google checks (claimed, reviews, photos, hours, primary category, secondary categories; 45 of 100 points), combined score /100. Honestly labeled:
   not a Google API scan.
-- https://snapfoldco.com/free-google-business-profile-checker — Free 15-point
+- https://snapfoldco.com/free-google-business-profile-checker — Free 15-item
   self-check tool: score a dental Google Business Profile out of 100
 - https://snapfoldco.com/chatgpt-dentist-recommendations — How ChatGPT and
   other AI tools recommend dentists, 10 test prompts, 7-step fix list

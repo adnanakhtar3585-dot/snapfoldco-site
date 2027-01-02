@@ -1,7 +1,7 @@
 # SnapFoldCo — full guide text for AI tools
 
 SnapFoldCo is a one-time Google Business Profile visibility fix for US dental
-practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79), a branch of Xarish Business Solutions
+practices (dentists only), a branch of Xarish Business Solutions
 (https://xarish.com), operating remotely from Pakistan. Price: $49 one-time
 for the first 5 clients, then $79, after a free 1-page audit; delivered in 48 hours from manager access,
 Monday-Friday; full refund if no fixable work is delivered.
@@ -21,8 +21,8 @@ Free tool · Any local business, any country
 Type your business name, city and country. The tool searches live
 OpenStreetMap map data for your listing and shows what is there and what is
 missing (address, phone, website, opening hours), then gives one-click
-Google Maps and Google search links plus five guided checks (claimed,
-reviews, photos, hours, category) for a combined score out of 100.
+Google Maps and Google search links plus six guided checks (claimed,
+reviews, photos, hours, primary category, secondary categories; weights 15+10+6+4+5+5 = 45 of 100 points) for a combined score out of 100.
 Honest limit: live map-data lookup plus guided Google check — not a Google
 API scan, because Google offers no free live scan of business profiles.
 Free, no email. Done-for-you fix $49 first 5 clients then $79 after a free
@@ -235,7 +235,7 @@ Add structured data. LocalBusiness/Dentist schema with hours and services, match
 
 Re-test monthly. Run the 10 prompts above, record who gets named, and watch whether your practice starts appearing.
 
-Not sure where your profile stands? Run the free 15-point checker first — it takes two minutes.
+Not sure where your profile stands? Run the free 15-item checker first — it takes two minutes.
 
 ### The honest limit
 
@@ -654,7 +654,7 @@ Self-check
 
 Search your exact practice name, signed out. Note whether the listing appears, whether it says you can claim it, and whether the address, phone and hours are right. Then search “dentist near me” and “dentist [your town]” from a spot a mile or two away and note where you appear — or whether you appear at all. Screenshot both; they are your before picture.
 
-Next, score the profile itself with our free checker: 15 points covering claim status, categories, services, hours, photos and reviews, with a score out of 100 and the missing items listed. If the checker flags basics, fix basics before buying anything. If the profile is complete but you still do not show, look at reviews, duplicates and category — in that order.
+Next, score the profile itself with our free checker: 15 items covering claim status, categories, services, hours, photos and reviews, with a score out of 100 and the missing items listed. If the checker flags basics, fix basics before buying anything. If the profile is complete but you still do not show, look at reviews, duplicates and category — in that order.
 
 Also test the newer front door: ask ChatGPT for a dentist in your town and see who gets named. Our ChatGPT dentist guide has 10 prompts to try and explains what feeds those answers. The same accurate, complete profile helps in both places; there is no separate trick, and nobody can guarantee a recommendation.
 
@@ -1985,7 +1985,7 @@ More: All guides · Free profile checker · GBP checklist for dentists · ChatGP
 # Core pages — summaries
 
 ## Home — https://snapfoldco.com/
-SnapFoldCo is a one-time Google Business Profile visibility fix for US dental practices (dentists first; optometrists may request the free audit now, same $49 intro while intro slots remain, then $79): free 1-page audit first, $49 for the first 5 paying clients then $79 one-time, 48 hours from manager access, Monday-Friday, no retainer, no ranking promise, no fake reviews. Includes description, categories/services, hours, appointment link, photos, review replies, before/after report and handover checklist. Claiming/verifying the profile is owner-only. Contact: contact@xarish.com. SnapFoldCo is a branch of Xarish Business Solutions, operating remotely from Pakistan; no US office or phone, no clients claimed yet.
+SnapFoldCo is a one-time Google Business Profile visibility fix for US dental practices (dentists only): free 1-page audit first, $49 for the first 5 paying clients then $79 one-time, 48 hours from manager access, Monday-Friday, no retainer, no ranking promise, no fake reviews. Includes description, categories/services, hours, appointment link, photos, review replies, before/after report and handover checklist. Claiming/verifying the profile is owner-only. Contact: contact@xarish.com. SnapFoldCo is a branch of Xarish Business Solutions, operating remotely from Pakistan; no US office or phone, no clients claimed yet.
 
 ## Pricing — https://snapfoldco.com/pricing
 Free 1-page audit; intro fix $49 one-time (first 5 clients), standard $79 one-time; DIY kit $19. Full refund if no fixable work is delivered. The free audit needs no card and no call. If the audit shows fixable work and you want us to do it, you can pay through an escrow order on Fiverr or Upwork (we can set that up for you — ask us and we will send the order details), or by Payoneer bank transfer — 50% to start, 50% on delivery. The price is $49 for the first 5 clients, then $79. Stripe/PayPal not accepted for receiving payments to Pakistan. Access is by manager invite only: you add us as a manager on your Google Business Profile — we never ask for your owner credentials or password, and you can revoke our access at any time. Claiming and verifying the profile must be done by you as the owner; Google requires it, and your handover checklist walks you through those steps.

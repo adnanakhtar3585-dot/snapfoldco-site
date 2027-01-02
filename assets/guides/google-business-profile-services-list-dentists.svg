@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2b2e"/><stop offset="1" stop-color="#0f4a44"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1050" cy="110" r="230" fill="none" stroke="#b8912f" stroke-opacity=".35" stroke-width="1.5"/>
+<circle cx="1050" cy="110" r="160" fill="none" stroke="#b8912f" stroke-opacity=".22" stroke-width="1.5"/>
+<text x="80" y="120" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing="7" fill="#c9a84c">SNAPFOLDCO</text>
+<text x="80" y="215" font-family="Georgia,'Times New Roman',serif" font-size="72" fill="#faf7ef"><tspan x="80" dy="0">GBP Services List</tspan><tspan x="80" dy="78">for Dentists</tspan></text>
+<rect x="82" y="335" width="120" height="2" fill="#b8912f"/>
+<text x="80" y="385" font-family="Arial,Helvetica,sans-serif" font-size="27" letter-spacing="1" fill="#d8e2dd">The services patients search for</text>
+<text x="80" y="562" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="5" fill="#9fb5ad">GOOGLE BUSINESS PROFILE FIX FOR US DENTISTS</text>
+</svg>

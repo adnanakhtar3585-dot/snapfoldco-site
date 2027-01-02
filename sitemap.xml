@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://snapfoldco.com/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://snapfoldco.com/assets/dentists-office.jpg</image:loc><image:title>Interior of a modern dental office</image:title></image:image>
@@ -10,158 +10,179 @@
   </url>
   <url>
     <loc>https://snapfoldco.com/guides</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/guides.svg</image:loc><image:title>Free Google Business Profile guides for dentists</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-kit</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-kit.svg</image:loc><image:title>Google Business Profile kit for dentists — 57-point DIY audit with templates</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/pricing</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/pricing.svg</image:loc><image:title>SnapFoldCo pricing — one-time Google Business Profile fix, $49 intro then $79, delivered in 48 hours</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/sample-audit</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/sample-audit.svg</image:loc><image:title>Sample one-page Google Business Profile audit for a fictional dental practice</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/faq</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/faq.svg</image:loc><image:title>SnapFoldCo frequently asked questions — price, timing, refunds and honest limits</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/about</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://snapfoldco.com/contact</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://snapfoldco.com/privacy</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://snapfoldco.com/terms</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://snapfoldco.com/free-google-business-profile-checker</loc>
-    <lastmod>2027-01-02</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/free-google-business-profile-checker.svg</image:loc><image:title>Free 15-item Google Business Profile checker for dentists, scored out of 100</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/chatgpt-dentist-recommendations</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/chatgpt-dentist-recommendations.svg</image:loc><image:title>Check whether ChatGPT recommends your dental practice with 10 honest prompts</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-checklist-dentists</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-checklist-dentists.svg</image:loc><image:title>Google Business Profile checklist for dentists, highest-impact items first</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-optimization-cost-dentists</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-optimization-cost-dentists.svg</image:loc><image:title>What Google Business Profile optimization costs dentists — published prices compared</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/dental-practice-not-showing-on-google-maps</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/dental-practice-not-showing-on-google-maps.svg</image:loc><image:title>Dental practice not showing on Google Maps — causes and fixes in order</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-categories-for-dentists</loc>
-    <lastmod>2027-01-02</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-categories-for-dentists.svg</image:loc><image:title>Google Business Profile categories for dentists — primary and secondary categories explained</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/how-to-respond-to-negative-google-reviews-dentist</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/how-to-respond-to-negative-google-reviews-dentist.svg</image:loc><image:title>How dentists should respond to negative Google reviews, with examples</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/unclaimed-google-business-profile-dentist</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/unclaimed-google-business-profile-dentist.svg</image:loc><image:title>How to claim an unclaimed Google Business Profile for your dental practice</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-statistics-dentists</loc>
-    <lastmod>2027-01-02</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-statistics-dentists.svg</image:loc><image:title>Google Business Profile statistics for dentists with sources</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-description-examples-dentists</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-description-examples-dentists.svg</image:loc><image:title>Google Business Profile description examples for dentists</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-services-list-dentists</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-services-list-dentists.svg</image:loc><image:title>Google Business Profile services list for dentists</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-posts-for-dentists-examples</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-posts-for-dentists-examples.svg</image:loc><image:title>Google Posts examples for dentists</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/how-to-get-more-google-reviews-dentist</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/how-to-get-more-google-reviews-dentist.svg</image:loc><image:title>How to get more Google reviews for dentists, with scripts and no fake reviews</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/google-business-profile-suspended-dentist</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/google-business-profile-suspended-dentist.svg</image:loc><image:title>Google Business Profile suspended for a dentist — reinstatement steps</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/author/adnan-akhtar</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://snapfoldco.com/business-visibility-checker</loc>
-    <lastmod>2027-01-02</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/business-visibility-checker.svg</image:loc><image:title>SnapFoldCo Business Visibility Checker — score your dental practice out of 100 with live map data and six guided checks</image:title></image:image>
   </url>
   <url>
     <loc>https://snapfoldco.com/sample-deliverables</loc>
-    <lastmod>2027-01-02</lastmod>
+    <lastmod>2027-01-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://snapfoldco.com/assets/guides/sample-deliverables.svg</image:loc><image:title>Sample SnapFoldCo deliverables — audit, fix checklist and completion report for a fictional practice</image:title></image:image>
   </url>
 </urlset>
