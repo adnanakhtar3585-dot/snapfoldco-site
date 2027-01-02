@@ -715,3 +715,36 @@ a:focus-visible,button:focus-visible{outline:3px solid rgba(14,124,91,.45);outli
 @media (max-width: 860px) { .lf-grid { grid-template-columns: 1fr; } .lf-section { padding: 48px 0; } }
 
 .guide-figure{margin:26px auto 4px;max-width:880px}.guide-figure img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 44px rgba(13,43,46,.18)}@media(max-width:560px){.guide-figure{margin:18px auto 2px}.guide-figure img{border-radius:10px}}
+
+/* ---------- Header fit fix, 3 Jan 2027 ----------
+   Root cause of the letter-by-letter logo/nav wrap on laptop: the full nav
+   (brand + 8 links incl. "$19 Google Business Profile kit" + Free audit)
+   is wider than the 1160px container, and the global
+   `a { overflow-wrap: anywhere }` let flex items shrink below min-content,
+   breaking words mid-letter instead of overflowing visibly.
+   Fix: brand and every nav link are nowrap + flex:none (never squeezed),
+   tighter gap/font so the full nav fits the 1160px container at >=1181px,
+   and below 1180px the existing hamburger takes over (text links hidden,
+   brand + toggle + Free audit only) — no width can wrap mid-word. */
+.brand { flex: none; white-space: nowrap; overflow-wrap: normal; }
+.nav-links { flex: none; gap: 18px; font-size: .9rem; }
+.nav-links a { flex: none; white-space: nowrap; overflow-wrap: normal; }
+@media (max-width: 1180px) {
+  .nav-links a:not(.btn) { display: none; }
+  .nav-toggle {
+    display: inline-grid; place-items: center; flex: none;
+    width: 44px; height: 44px; padding: 0; background: none;
+    border: 1px solid var(--line); border-radius: 10px; cursor: pointer;
+  }
+  .nav-toggle span { display: block; width: 20px; height: 2px; background: var(--ink); border-radius: 2px; margin: 2.5px 0; transition: transform .2s ease, opacity .2s ease; }
+  .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle.open span:nth-child(2) { opacity: 0; }
+  .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .mobile-nav:not([hidden]) { display: flex; }
+}
+@media (max-width: 560px) {
+  .nav { gap: 10px; padding: 12px 16px; }
+  .brand { font-size: 1.08rem; gap: 8px; }
+  .brand-mark { width: 32px; height: 32px; border-radius: 9px; }
+  .nav-links .btn-sm { padding: 9px 12px; font-size: .85rem; }
+}
